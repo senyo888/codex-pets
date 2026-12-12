@@ -59,8 +59,8 @@ frame-zero PNG comparison still apply.
 WebP canvas and bitstream dimensions are checked before native decoder creation.
 Header pet crops must also fit within the `1200 × 560` output before resizing, so a
 very thin visible strip cannot cause an excessive allocation. The V1 header generator
-retains its explicit seven-pet composition guard; it needs a separate composition
-update before it can render the current eight-pet catalogue through its CLI.
+retains its seven-pet composition guard. Rendering a larger catalogue through its
+CLI requires a separate composition update.
 
 Run `python scripts/test_image_safety.py` to exercise malformed inputs, pre-decoder
 rejections, supported scales, and valid PNG/WebP paths. This check also runs in CI.

@@ -291,7 +291,8 @@ h1 {
   --accent-rgb: 249, 198, 66;
 }
 
-.pet-aethermite {
+.pet-aethermite,
+.pet-sprout {
   --accent: #54e6c3;
   --accent-rgb: 84, 230, 195;
 }
@@ -658,7 +659,8 @@ h1 {
   --accent-rgb: 249, 198, 66;
 }
 
-.aethermite-theme .installer-card {
+.aethermite-theme .installer-card,
+.sprout-theme .installer-card {
   --accent: #54e6c3;
   --accent-rgb: 84, 230, 195;
 }

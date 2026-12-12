@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "scope": "Desktop atlas, animation and direction checks.",
+  "petId": "sprout",
+  "validatedAt": "2026-12-12",
+  "spriteVersionNumber": 2,
+  "format": "WEBP",
+  "mode": "RGBA",
+  "width": 1536,
+  "height": 2288,
+  "columns": 8,
+  "rows": 11,
+  "sha256": "1afe0cd9d765834ffb1ef2320f3d15bae7b4f3abe6073a1166cc623fb422d7c2",
+  "atlasValidation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
+  },
+  "directionValidation": {
+    "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
+    "cardinalGatesPassed": 4,
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
+    "semanticFailures": 0,
+    "reviewNote": "The eyes and mouth move together around the neutral pose. All 16 looks follow clockwise order with no reversal at the wrap to up."
+  },
+  "continuity": {
+    "ok": true,
+    "reviewRequired": true,
+    "scanlineWarnings": 16,
+    "enclosedPixelsAtAlpha0": 0,
+    "enclosedPixelsAtAlpha16": 0,
+    "reviewNote": "All 16 looks have gaps between leaves or around the glints. Flood fill from the outside reached all background pixels at both thresholds. No visible jump in scale or position."
+  },
+  "visualReview": {
+    "standardRowsReviewed": 9,
+    "reviewNote": "Independent review confirmed consistent identity, framing and motion across the nine standard rows. The eyes close during the wave.",
+    "detachedElements": "The maintainer confirmed both gold glints as permanent character ornaments. They are separate from the body in all 74 poses, including neutral."
+  },
+  "directionSheet": "The first three rows show native cells. The detail rows use a 144 × 156 crop at (24, 40) in each cell, enlarged to 180 × 195 with Lanczos sampling."
+}
