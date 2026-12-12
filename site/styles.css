@@ -297,7 +297,8 @@ h1 {
   --accent-rgb: 84, 230, 195;
 }
 
-.pet-aetherbite {
+.pet-aetherbite,
+.pet-floaty {
   --accent: #58aeff;
   --accent-rgb: 88, 174, 255;
 }
@@ -665,7 +666,8 @@ h1 {
   --accent-rgb: 84, 230, 195;
 }
 
-.aetherbite-theme .installer-card {
+.aetherbite-theme .installer-card,
+.floaty-theme .installer-card {
   --accent: #58aeff;
   --accent-rgb: 88, 174, 255;
 }
