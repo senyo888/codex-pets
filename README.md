@@ -8,7 +8,7 @@
 
 An independent community catalogue of custom animated pets for the Codex desktop app, with guided installer pages and validation evidence you can review.
 
-![Pets](https://img.shields.io/badge/pets-9-67e8f9?style=flat-square)
+![Pets](https://img.shields.io/badge/pets-10-67e8f9?style=flat-square)
 ![Sprite format](https://img.shields.io/badge/sprite%20format-v2-a78bfa?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC%20BY%204.0-fbbf24?style=flat-square)
 [![Give Codex Pets a star on GitHub](https://img.shields.io/github/stars/senyo888/codex-pets?style=flat-square&logo=github&label=Give%20us%20a%20star&color=fbbf24)](https://github.com/senyo888/codex-pets)
@@ -22,10 +22,11 @@ An independent community catalogue of custom animated pets for the Codex desktop
 <a href="pets/scarlet/README.md"><img src="pets/scarlet/preview.gif?v=f88c094046c2" alt="Scarlet's calm idle animation" width="150"></a>
 <a href="pets/aureo/README.md"><img src="pets/aureo/preview.gif?v=f2f2b04af2dd" alt="Áureo's golden dragon idle animation" width="150"></a>
 <a href="pets/sprout/README.md"><img src="pets/sprout/preview.gif?v=6b5524a81150" alt="Sprout's mint-green leaves lifting in a gentle idle hover" width="150"></a>
+<a href="pets/floaty/README.md"><img src="pets/floaty/preview.gif?v=a550b4270ff9" alt="Floaty bobbing in the air and blinking with a smile" width="150"></a>
 
-## [Bella](pets/bella/README.md) · [AetherWing](pets/aetherwing/README.md) · [AetherCore](pets/aethercore/README.md) · [AetherMite](pets/aethermite/README.md) · [Aetherbite](pets/aetherbite/README.md) · [Calian](pets/calian/README.md) · [Scarlet](pets/scarlet/README.md) · [Áureo](pets/aureo/README.md) · [Sprout](pets/sprout/README.md)
+## [Bella](pets/bella/README.md) · [AetherWing](pets/aetherwing/README.md) · [AetherCore](pets/aethercore/README.md) · [AetherMite](pets/aethermite/README.md) · [Aetherbite](pets/aetherbite/README.md) · [Calian](pets/calian/README.md) · [Scarlet](pets/scarlet/README.md) · [Áureo](pets/aureo/README.md) · [Sprout](pets/sprout/README.md) · [Floaty](pets/floaty/README.md)
 
-*9 distinct companions, each shipped as a transparent and inspectable v2 package.*
+*10 distinct companions, each shipped as a transparent and inspectable v2 package.*
 
 [**Browse the catalogue**](https://senyo888.github.io/codex-pets/) · [**Add your pet**](CONTRIBUTING.md#add-your-pet)
 
@@ -47,6 +48,7 @@ An independent community catalogue of custom animated pets for the Codex desktop
 | 007 | [**Scarlet**](pets/scarlet/README.md) | Scarlet pairs vigilant drift tracing with propulsive follow-through, carrying every correction to verified closure beside Calian. | Sprite v2 | Validated and ready |
 | 008 | [**Áureo**](pets/aureo/README.md) | A warm, attentive golden dragon with a dark leather harness, an amber chest gem, and a loyal, watchful personality. | Sprite v2 | Reviewed with limitations |
 | 009 | [**Sprout**](pets/sprout/README.md) | One leaf lifts before the other as Sprout tilts to say hello, then settles into a quiet hover. | Sprite v2 | Validated and ready |
+| 010 | [**Floaty**](pets/floaty/README.md) | Floaty glides beside you, following each turn with a flick of the crest and a sweep of the tail. | Sprite v2 | Validated and ready |
 
 Each companion has a distinct identity and animation language. Every animated preview above is derived from its packaged atlas and uses a
 6.6-second idle loop, matching the desktop renderer checked in version 26.930.21537.
@@ -73,6 +75,7 @@ Each HTTPS installer page offers an **Open in Codex** handoff and direct package
 | Scarlet | `scarlet` | [Open installer](https://senyo888.github.io/codex-pets/install/scarlet/) | [Read README](pets/scarlet/README.md) |
 | Áureo | `aureo` | [Open installer](https://senyo888.github.io/codex-pets/install/aureo/) | [Read README](pets/aureo/README.md) |
 | Sprout | `sprout` | [Open installer](https://senyo888.github.io/codex-pets/install/sprout/) | [Read README](pets/sprout/README.md) |
+| Floaty | `floaty` | [Open installer](https://senyo888.github.io/codex-pets/install/floaty/) | [Read README](pets/floaty/README.md) |
 
 After installation, open **Settings → Pets**, choose your companion, and wake it with `/pet`.
 
@@ -103,7 +106,7 @@ Every published pet includes:
 - direction and continuity review;
 - public QA sheets and a sanitized validation summary.
 
-All 9 published pets ship as exact `1536 × 2288` RGBA WebP atlases. Each published spritesheet's SHA-256 matches `catalog.json` and its linked validation summary.
+All 10 published pets ship as exact `1536 × 2288` RGBA WebP atlases. Each published spritesheet's SHA-256 matches `catalog.json` and its linked validation summary.
 
 Áureo retains the submitted artwork and is reviewed with limitations: some leftward
 looks face right, and strict chroma validation reports small edge residues. See
@@ -120,6 +123,7 @@ looks face right, and strict chroma validation reports small edge residues. See
 | Scarlet | `f94405dc13396f703b600f4462342d5928ec7716461c86ad96551fec63b54840` | [Summary](pets/scarlet/qa/validation-summary.json) |
 | Áureo | `614dabf05306723f15415b2ae7ecae47ba4e9437ffd5083a437303f763e67098` | [Summary](pets/aureo/qa/validation-summary.json) |
 | Sprout | `1afe0cd9d765834ffb1ef2320f3d15bae7b4f3abe6073a1166cc623fb422d7c2` | [Summary](pets/sprout/qa/validation-summary.json) |
+| Floaty | `2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28` | [Summary](pets/floaty/qa/validation-summary.json) |
 
 ## Repository layout
 

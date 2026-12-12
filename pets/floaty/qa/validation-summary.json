@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "scope": "Desktop v2 package, previews and visual review. Native playback was not tested.",
+  "petId": "floaty",
+  "validatedAt": "2026-12-12",
+  "spriteVersionNumber": 2,
+  "format": "WEBP",
+  "mode": "RGBA",
+  "width": 1536,
+  "height": 2288,
+  "columns": 8,
+  "rows": 11,
+  "sha256": "2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28",
+  "atlasValidation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "minimumPaddingPixels": 5,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
+  },
+  "idlePreview": {
+    "frames": 6,
+    "durationMs": 6600,
+    "stillMatchesFrameZero": true
+  },
+  "directionValidation": {
+    "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindAxisJudgmentsPassed": 28,
+    "cardinalGatesPassed": 4,
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
+    "semanticFailures": 0,
+    "reviewNote": "The eyes track clockwise from up through all four quadrants and return to up without a reversal."
+  },
+  "continuity": {
+    "ok": true,
+    "reviewRequired": true,
+    "scanlineWarnings": 7,
+    "flaggedAnglesDegrees": [202.5, 225, 247.5, 270, 292.5, 315, 337.5],
+    "enclosedPixelsAtAlpha0": 0,
+    "enclosedPixelsAtAlpha16": 0,
+    "reviewNote": "The gaps between the crest tips open to the background. A four-way flood fill from the cell edge reached every background pixel at both thresholds across all 74 poses."
+  },
+  "visualReview": {
+    "standardRowsReviewed": 9,
+    "reviewNote": "Independent frame review confirmed left and right travel, a raised flipper in the wave, a grin at the jump peak and a drooping frown on failure. The crest and tail stay attached throughout."
+  }
+}
