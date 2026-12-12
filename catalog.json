@@ -144,6 +144,24 @@
         "traits": ["Loyal", "Watchful", "Curious"],
         "previewAlt": "Áureo's golden dragon idle animation"
       }
+    },
+    {
+      "catalogueNumber": "009",
+      "publicationState": "published",
+      "id": "sprout",
+      "displayName": "Sprout",
+      "description": "A mint-green seedling that greets you with a curious tilt of its leaves.",
+      "spriteVersionNumber": 2,
+      "spritesheetPath": "pets/sprout/spritesheet.webp",
+      "previewPath": "pets/sprout/preview.gif",
+      "installPage": "https://senyo888.github.io/codex-pets/install/sprout/",
+      "sha256": "1afe0cd9d765834ffb1ef2320f3d15bae7b4f3abe6073a1166cc623fb422d7c2",
+      "presentation": {
+        "shortRole": "Curious seedling",
+        "summary": "One leaf lifts before the other as Sprout tilts to say hello, then settles into a quiet hover.",
+        "traits": ["Shy", "Curious", "Gentle"],
+        "previewAlt": "Sprout's mint-green leaves lifting in a gentle idle hover"
+      }
     }
   ]
 }
