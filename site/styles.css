@@ -303,6 +303,12 @@ h1 {
   --accent-rgb: 88, 174, 255;
 }
 
+.pet-ember,
+.ember-theme .installer-card {
+  --accent: #ffaf62;
+  --accent-rgb: 255, 175, 98;
+}
+
 .pet-calian {
   --accent: #ff8a73;
   --accent-rgb: 255, 138, 115;

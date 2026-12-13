@@ -180,6 +180,24 @@
         "traits": ["Calm", "Curious", "Companionable"],
         "previewAlt": "Floaty bobbing in the air and blinking with a smile"
       }
+    },
+    {
+      "catalogueNumber": "011",
+      "publicationState": "published",
+      "id": "ember",
+      "displayName": "Ember",
+      "description": "A little orange fox in a teal scarf keeps you company, with a fluffy tail curled close.",
+      "spriteVersionNumber": 2,
+      "spritesheetPath": "pets/ember/spritesheet.webp",
+      "previewPath": "pets/ember/preview.gif",
+      "installPage": "https://senyo888.github.io/codex-pets/install/ember/",
+      "sha256": "8ce0e3d81524b6e461d321319ba51d6bcfa24696439ecc9e669906dca4d52a1e",
+      "presentation": {
+        "shortRole": "Fireside fox",
+        "summary": "Ember waves hello with one paw and jumps for joy with both eyes squeezed shut.",
+        "traits": ["Warm", "Playful", "Attentive"],
+        "previewAlt": "Ember, a smiling orange fox with a teal scarf and a white-tipped tail"
+      }
     }
   ]
 }
