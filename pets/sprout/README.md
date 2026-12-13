@@ -16,12 +16,14 @@
 
 ## Personality
 
-Sprout says hello one leaf at a time. The first leaf lifts, the second follows
-a beat later, and Sprout tips forward before bobbing back into a quiet hover.
-Watch the wave for a quick blink and a smile.
+**The shy little explorer**
 
-Two gold glints float beside Sprout in every pose, even at rest. When Sprout
-looks around, the whole face turns beneath the leaves.
+Sprout is a little shy around new faces. For about three seconds.
+Then curiosity takes over and the whole seedling tips forward for
+a better look.
+
+Even the leaves have different ideas about saying hello. One waves
+straight away. The other needs a moment to work up the courage.
 
 ## Package
 
