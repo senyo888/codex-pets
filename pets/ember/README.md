@@ -16,9 +16,15 @@
 
 ## Personality
 
-Ember waves with one paw, pink pads facing you. At the top of a jump, both
-eyes squeeze shut and the little fox breaks into a grin. When something goes
-wrong, the ears droop. During a review, one paw comes up to the cheek.
+**The enthusiastic optimist**
+
+Ember has a gift for making small victories feel enormous. Fixed a typo?
+That calls for a leap into the air, eyes squeezed shut and a grin from
+ear to ear.
+
+When things go wrong, those ears droop in sympathy. Come review time,
+Ember rests a paw against one cheek and gives your work the full
+attention of a fox who suspects there’s a biscuit in it.
 
 ## Package
 

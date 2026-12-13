@@ -16,12 +16,14 @@
 
 ## Personality
 
-Floaty likes to watch you work. Look closely and you’ll see a tiny window
-reflected in each eye. When something catches Floaty’s attention, the crest
-bends into the turn and the tail sweeps round behind.
+**The quiet companion**
 
-Watch for the little wave and the eyes-closed grin at the top of a jump.
-When a task goes wrong, Floaty sinks into a frown, then slowly opens both eyes.
+Floaty’s idea of a perfect afternoon is doing separate things in the same
+room. A quiet spot beside you and the occasional wave will do nicely.
+
+This little house spirit does try to be discreet. Unfortunately, every
+casual glance over your shoulder comes with a flick of the crest and a
+great big sweep of the tail.
 
 ## Package
 
