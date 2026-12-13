@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "scope": "Desktop v2 package, idle previews and visual review. Native playback was not tested.",
+  "petId": "ember",
+  "validatedAt": "2026-12-13",
+  "spriteVersionNumber": 2,
+  "format": "WEBP",
+  "mode": "RGBA",
+  "width": 1536,
+  "height": 2288,
+  "columns": 8,
+  "rows": 11,
+  "sha256": "8ce0e3d81524b6e461d321319ba51d6bcfa24696439ecc9e669906dca4d52a1e",
+  "atlasValidation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "usedCells": 74,
+    "distinctPoses": 66,
+    "unusedTransparentCells": 14,
+    "minimumPaddingPixels": 3,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
+  },
+  "idlePreview": {
+    "frames": 6,
+    "durationMs": 6600,
+    "stillMatchesFrameZero": true
+  },
+  "directionValidation": {
+    "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
+    "cardinalGatesPassed": 4,
+    "semanticPasses": 16,
+    "reviewNote": "The nose and eyes track clockwise from up through all four quadrants. The head tilt helps distinguish the shallow diagonal looks."
+  },
+  "continuity": {
+    "ok": true,
+    "reviewRequired": true,
+    "scanlineWarnings": 16,
+    "lookCellsWithEnclosedGaps": 0,
+    "standardCellsWithEnclosedGapsAtAlpha0": 16,
+    "standardCellsWithEnclosedGapsAtAlpha16": 23,
+    "reviewNote": "The gaps between the ear tips open to the background in all 16 looks. Small enclosed gaps occur in some standard frames. Every occupied cell has one connected silhouette at both alpha thresholds."
+  },
+  "visualReview": {
+    "standardRowsReviewed": 9,
+    "reviewNote": "The orange coat, teal scarf and white tail tip stay consistent during both runs. Ember waves one paw, closes both eyes at the peak of the jump and lowers both ears on failure."
+  }
+}
