@@ -1,0 +1,60 @@
+{
+  "ok": true,
+  "scope": "Desktop v2 package, idle previews and visual review. Native playback was not tested.",
+  "petId": "pocket-santa",
+  "validatedAt": "2026-12-15",
+  "spriteVersionNumber": 2,
+  "format": "WEBP",
+  "mode": "RGBA",
+  "width": 1536,
+  "height": 2288,
+  "columns": 8,
+  "rows": 11,
+  "sha256": "ee6397c56d8d05bdbe9d39701789303109e33e4cfb84eda295a855fd674d3b48",
+  "atlasValidation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "usedCells": 74,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "minimumPaddingPixels": 5,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
+  },
+  "idlePreview": {
+    "frames": 6,
+    "durationMs": 6600,
+    "stillMatchesFrameZero": true
+  },
+  "directionValidation": {
+    "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
+    "cardinalGatesPassed": 4,
+    "semanticPasses": 15,
+    "reviewNote": "The 45° and 67.5° upper-right glances look similar. All 16 direction cells and the neutral pose match the blind-reviewed artwork.",
+    "semanticWarnings": 1
+  },
+  "continuity": {
+    "ok": true,
+    "reviewRequired": true,
+    "lookCellsWithEnclosedGaps": 0,
+    "differenceOutliers": [
+      "157.5° to 180°",
+      "337.5° to 0°"
+    ],
+    "reviewNote": "At the downward transition the nose drops and the parcel shifts slightly. At the upward transition the nose centres and the pom-pom swings outward. The boots and buckle stay steady."
+  },
+  "visualReview": {
+    "standardRowsReviewed": 9,
+    "reviewNote": "Santa glances at the parcel and to the other side while idle. The jumping row deliberately substitutes a right-mitten gift offer. The left mitten holds the sack. All five frames share the idle boot baseline at 188 pixels, with zero lift."
+  }
+}
