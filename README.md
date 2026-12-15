@@ -52,7 +52,7 @@ An independent community catalogue of custom animated pets for the Codex desktop
 | 009 | [**Sprout**](pets/sprout/README.md) | One leaf lifts before the other as Sprout tilts to say hello, then settles into a quiet hover. | Sprite v2 | Validated and ready |
 | 010 | [**Floaty**](pets/floaty/README.md) | Floaty glides beside you, following each turn with a flick of the crest and a sweep of the tail. | Sprite v2 | Validated and ready |
 | 011 | [**Ember**](pets/ember/README.md) | Ember waves hello with one paw and jumps for joy with both eyes squeezed shut. | Sprite v2 | Validated and ready |
-| 012 | [**Pocket Santa**](pets/pocket-santa/README.md) | Pocket Santa checks his sack, spots the little green parcel and holds it out for you. | Sprite v2 | Validated and ready |
+| 012 | [**Pocket Santa**](pets/pocket-santa/README.md) | Ho ho ho! Santa’s on his way. I hope you’ve been very good today! | Sprite v2 | Validated and ready |
 
 Each companion has a distinct identity and animation language. Every animated preview above is derived from its packaged atlas and uses a
 6.6-second idle loop, matching the desktop renderer checked in version 26.930.21537.
