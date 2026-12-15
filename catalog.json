@@ -198,6 +198,24 @@
         "traits": ["Warm", "Playful", "Attentive"],
         "previewAlt": "Ember, a smiling orange fox with a teal scarf and a white-tipped tail"
       }
+    },
+    {
+      "catalogueNumber": "012",
+      "publicationState": "published",
+      "id": "pocket-santa",
+      "displayName": "Pocket Santa",
+      "description": "A little vinyl Santa with a heavy gift sack, a cheerful wave and a determined waddle.",
+      "spriteVersionNumber": 2,
+      "spritesheetPath": "pets/pocket-santa/spritesheet.webp",
+      "previewPath": "pets/pocket-santa/preview.gif",
+      "installPage": "https://senyo888.github.io/codex-pets/install/pocket-santa/",
+      "sha256": "ee6397c56d8d05bdbe9d39701789303109e33e4cfb84eda295a855fd674d3b48",
+      "presentation": {
+        "shortRole": "Midnight courier",
+        "summary": "Ho ho ho! Santa’s on his way. I hope you’ve been very good today!",
+        "traits": ["Jolly", "Thoughtful", "Generous"],
+        "previewAlt": "Pocket Santa looking from side to side with a green parcel peeking out of his burgundy sack"
+      }
     }
   ]
 }

@@ -309,6 +309,12 @@ h1 {
   --accent-rgb: 255, 175, 98;
 }
 
+.pet-pocket-santa,
+.pocket-santa-theme .installer-card {
+  --accent: #7de6ac;
+  --accent-rgb: 125, 230, 172;
+}
+
 .pet-calian {
   --accent: #ff8a73;
   --accent-rgb: 255, 138, 115;
