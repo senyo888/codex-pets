@@ -29,7 +29,7 @@ Its evolved ivory-and-champagne shell now carries a richer brushed-metal finish,
 | Atlas | `1536 × 2288` WebP |
 | Cell size | `192 × 208` |
 | Animation rows | 9 standard + 2 look-direction rows |
-| SHA-256 | `5ad38c56af287375f32e3706f119720a6c9122e8b5490a7fd7d6e07b05fc44dd` |
+| SHA-256 | `0918897efee806f3ce294f222ad5976baa139b9cfecc33f22d02bbf5b49ef7fa` |
 
 The package contains the exact validated spritesheet and its matching `pet.json`. No rescaling, recompression, or post-validation sprite editing was applied before publication.
 
@@ -45,17 +45,11 @@ Then select AetherCore in **Settings → Pets** and use `/pet` to wake or tuck i
 
 ## Validation
 
-AetherCore passed the Codex v2 atlas validator with:
+The head and halo turn together through the lower left quadrant while the chest cog stays centred.
 
-- correct `8 × 11` geometry and alpha transparency;
-- no structural errors or validator warnings;
-- no transparent-pixel RGB residue;
-- no chroma fringe after the authoritative cleanup pass;
-- all four cardinal look directions confirmed;
-- 12 passed and 4 reviewed intermediate semantic direction verdicts, with no failures;
-- reviewed near-axis blind-direction warnings with no labeled-loop reversal;
-- one reviewed `157.5 → 180` continuity outlier caused by the natural change from a narrow three-quarter pose to the fuller front-down pose, with no visible snap, scale pop, clipping, identity drift, or broken attachment;
-- independent final visual QA across all nine motion previews and both look rows.
+- The v2 atlas has 74 distinct poses and 14 transparent unused cells. It passed structural checks with no errors, warnings or hidden RGB residue.
+- Three independent reviewers each scored **28/28** on 14 blind direction pairs. All 16 looks passed the labelled review, including the turn back to up.
+- The two larger changes just below the side views come from the head tilting and the ear gears moving. The feet and chest stay aligned.
 
 [Read the validation summary](qa/validation-summary.json)
 

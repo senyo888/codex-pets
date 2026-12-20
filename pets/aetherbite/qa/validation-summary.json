@@ -2,7 +2,7 @@
   "ok": true,
   "petId": "aetherbite",
   "displayName": "Aetherbite",
-  "validatedAt": "2026-07-14",
+  "validatedAt": "2026-12-20",
   "spriteVersionNumber": 2,
   "format": "WEBP",
   "mode": "RGBA",
@@ -10,12 +10,20 @@
   "height": 2288,
   "columns": 8,
   "rows": 11,
-  "sha256": "18ce2adf6e4b30c42b1943cd32398757014d26c729b7f3a63e4d969abed40346",
+  "sha256": "7b1c464eddea0761a1a6256be0c8a9af1b77fe5b0fc5c0503106942e50764a81",
   "atlasValidation": {
     "ok": true,
     "errors": 0,
     "warnings": 0,
-    "transparentRgbResiduePixels": 0
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
   },
   "chromaDespill": {
     "ok": true,
@@ -23,11 +31,15 @@
   },
   "directionValidation": {
     "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
     "cardinalGatesPassed": 4,
-    "semanticPasses": 12,
-    "semanticWarnings": 4,
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
     "semanticFailures": 0,
-    "reviewNote": "Intermediate-axis warnings were accepted after all four hard cardinal gates passed and labeled normal-size loop review confirmed the intended quadrants without reversal."
+    "reviewNote": "The helmet tips upward through the last diagonal before returning to the straight-up pose."
   },
   "visualDesign": {
     "style": "cinematic modern dimensional bio-digital tinkerer",
@@ -42,11 +54,19 @@
     "stateSemanticsPreserved": true,
     "directionalTravel": "alternating articulated rightward gait with deterministic mirrored leftward cadence",
     "activeWork": "focused visor, head, hand, and body articulation without literal travel gait",
-    "lookMechanics": "eyes lead; rigid helmet and visor follow; torso and wings add restrained parallax"
+    "lookMechanics": "The helmet tips upward through the last diagonal before returning to the straight-up pose."
   },
   "continuity": {
     "ok": true,
     "reviewRequired": true,
-    "reviewNote": "Metric warnings were visually reviewed; crystalline-wing openings, occlusion, and parallax remain coherent with no snap, scale pop, clipping, identity drift, or broken attachment."
+    "scanlineWarnings": 16,
+    "transitionWarnings": 2,
+    "reviewNote": "The gaps between the wings and helmet stay open. The visor drops and the crest rises just below each side view while the legs and wings stay steady."
+  },
+  "motionRepair": {
+    "state": "running-left",
+    "framesReviewed": 8,
+    "minimumClearancePixels": 5,
+    "reviewNote": "Each leftward stride mirrors its rightward counterpart to keep the hands, feet and wings inside the frame."
   }
 }

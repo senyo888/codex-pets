@@ -1,7 +1,7 @@
 {
   "ok": true,
   "petId": "aethermite",
-  "validatedAt": "2026-07-14",
+  "validatedAt": "2026-12-20",
   "spriteVersionNumber": 2,
   "format": "WEBP",
   "mode": "RGBA",
@@ -9,12 +9,20 @@
   "height": 2288,
   "columns": 8,
   "rows": 11,
-  "sha256": "13869434db6f58f07c0d2571def9d8da624bc77416adc4964727084d23840384",
+  "sha256": "0f9400091da45f3afd5f2e97145053fd718254ceeaef3fb36c4a27fd08bf4e5c",
   "atlasValidation": {
     "ok": true,
     "errors": 0,
     "warnings": 0,
-    "transparentRgbResiduePixels": 0
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
   },
   "chromaDespill": {
     "ok": true,
@@ -22,15 +30,27 @@
   },
   "directionValidation": {
     "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
     "cardinalGatesPassed": 4,
-    "semanticPasses": 4,
-    "semanticWarnings": 12,
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
     "semanticFailures": 0,
-    "reviewNote": "Intermediate-axis ambiguity was accepted after labeled review confirmed the intended clockwise screen-glyph progression without reversal."
+    "reviewNote": "Two cyan marks on the visor point together through all 16 directions while the shell stays still."
   },
   "continuity": {
     "ok": true,
     "reviewRequired": true,
-    "reviewNote": "Metric warnings and intentional shell gaps were visually reviewed; no conspicuous snap, clipping, identity drift, or broken attachment was present."
+    "scanlineWarnings": 16,
+    "transitionWarnings": 0,
+    "reviewNote": "The gaps beside the crest and ears remain open. Only the visor changes during the turn."
+  },
+  "motionRepair": {
+    "state": "running-left",
+    "framesReviewed": 8,
+    "minimumClearancePixels": 5,
+    "reviewNote": "Each leftward stride mirrors the matching rightward pose so the shell, feet and fins stay inside the frame."
   }
 }

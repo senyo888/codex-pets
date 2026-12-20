@@ -39,7 +39,7 @@ Calian and [Scarlet](../scarlet/README.md) work as a coordinated pair. Calian is
 | Atlas | `1536 × 2288` WebP |
 | Cell size | `192 × 208` |
 | Animation rows | 9 standard + 2 look-direction rows |
-| SHA-256 | `4b9ac6125a4222a5e2391ba04ee3bf0a0b6c2fcd98aa07c8f2b2322dd614933b` |
+| SHA-256 | `54e34de7e5a8e8f7026c2a7c73bcd5a742dd2c74f1def8bfd48e5dccf08a2d0c` |
 
 The package contains the exact validated spritesheet and its matching `pet.json`. No rescaling, recompression, or post-validation sprite editing was applied before publication.
 
@@ -55,15 +55,11 @@ Then select Calian in **Settings → Pets** and use `/pet` to wake or tuck her a
 
 ## Validation
 
-Calian passed the v2 atlas validator with:
+Calian turns her chin and gaze to the right as she looks down. Her stance stays steady through the bow.
 
-- correct `8 × 11` geometry and alpha transparency;
-- no structural errors or validator warnings;
-- no transparent-pixel RGB residue;
-- all four cardinal look directions confirmed;
-- no failed semantic direction verdicts;
-- three reviewed intermediate-direction warnings with no visible reversal, clipping, identity drift, or broken attachment;
-- a consistent adult CGI identity, compact hair, and proportional non-bulky legs across all standard and look-direction cells.
+- The v2 atlas has 74 distinct poses and 14 transparent unused cells. It passed structural checks with no errors, warnings or hidden RGB residue.
+- Three independent reviewers each scored **28/28** on 14 blind direction pairs. All 16 looks passed the labelled review, including the turn back to up.
+- The change as Calian lifts her head from the bow comes from her face and hair. Her body stays aligned.
 
 [Read the validation summary](qa/validation-summary.json)
 

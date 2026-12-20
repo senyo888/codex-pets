@@ -1,7 +1,7 @@
 {
   "ok": true,
   "petId": "calian",
-  "validatedAt": "2026-07-15",
+  "validatedAt": "2026-12-20",
   "spriteVersionNumber": 2,
   "format": "WEBP",
   "mode": "RGBA",
@@ -9,12 +9,20 @@
   "height": 2288,
   "columns": 8,
   "rows": 11,
-  "sha256": "4b9ac6125a4222a5e2391ba04ee3bf0a0b6c2fcd98aa07c8f2b2322dd614933b",
+  "sha256": "54e34de7e5a8e8f7026c2a7c73bcd5a742dd2c74f1def8bfd48e5dccf08a2d0c",
   "atlasValidation": {
     "ok": true,
     "errors": 0,
     "warnings": 0,
-    "transparentRgbResiduePixels": 0
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
   },
   "chromaDespill": {
     "ok": true,
@@ -22,11 +30,15 @@
   },
   "directionValidation": {
     "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
     "cardinalGatesPassed": 4,
-    "semanticPasses": 13,
-    "semanticWarnings": 3,
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
     "semanticFailures": 0,
-    "reviewNote": "Three intermediate-axis ambiguities were accepted only after labeled normal-size review confirmed the intended quadrants and a continuous ordered loop."
+    "reviewNote": "Calian turns her chin and gaze to the right as she looks down. Her stance stays steady through the bow."
   },
   "interactionValidation": {
     "deliberateFourFrameWave": true,
@@ -36,6 +48,8 @@
   "continuity": {
     "ok": true,
     "reviewRequired": true,
-    "reviewNote": "Boundary metric outliers were visually reviewed as natural profile-to-frontal changes with no visible snap, scale pop, identity shift, or broken attachment."
+    "scanlineWarnings": 0,
+    "transitionWarnings": 1,
+    "reviewNote": "The change as Calian lifts her head from the bow comes from her face and hair. Her body stays aligned."
   }
 }
