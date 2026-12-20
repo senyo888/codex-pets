@@ -8,7 +8,7 @@
 
 *A little orange fox in a teal scarf keeps you company, with a fluffy tail curled close.*
 
-[**Install Ember**](https://senyo888.github.io/codex-pets/install/ember/)
+[**Install Ember**](https://senyo888.github.io/codex-pets/install/ember/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27b510bc88819196870d45ea1e86f0)
 
 </div>
 

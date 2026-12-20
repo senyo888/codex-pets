@@ -156,7 +156,8 @@ Home Assistant. Changing preview timing cannot change installed runtime timing.
 
 Desktop v2 atlases and ChatGPT web derivatives have separate contracts. Desktop files
 are local; web adoption links and uploads are separate distribution records. Do not
-replace an eleven-row desktop atlas with a nine-row web export.
+replace an eleven-row desktop atlas with a nine-row web export. For changes to
+shared pets, follow the [adoption link checks](CATALOG_CONTRACT.md#adopt-in-chatgpt).
 
 Sources: [Pets](https://learn.chatgpt.com/docs/pets) and
 [September 11 pet controls update](https://learn.chatgpt.com/docs/changelog), checked

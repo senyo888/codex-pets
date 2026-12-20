@@ -1,0 +1,46 @@
+{
+  "bella": {
+    "url": "https://chatgpt.com/s/sharepet_6b27af13b5a8819187005b08434cf2c9",
+    "spritesheetSha256": "495861e85812133790f958fe0020d103bcef25db2202bad197e430da4e70f97e"
+  },
+  "aetherwing": {
+    "url": "https://chatgpt.com/s/sharepet_6b27b51a93c88191a34b37c52500472c",
+    "spritesheetSha256": "c5b03756e270516b8200b75cef811e094f768638633273eadc3ce0c6fa5002fa"
+  },
+  "aethercore": {
+    "url": "https://chatgpt.com/s/sharepet_6b27af0bd32081918b2a4a93aa481aee",
+    "spritesheetSha256": "0918897efee806f3ce294f222ad5976baa139b9cfecc33f22d02bbf5b49ef7fa"
+  },
+  "aethermite": {
+    "url": "https://chatgpt.com/s/sharepet_6b27af18089481918a3a4cb97ea19072",
+    "spritesheetSha256": "0f9400091da45f3afd5f2e97145053fd718254ceeaef3fb36c4a27fd08bf4e5c"
+  },
+  "aetherbite": {
+    "url": "https://chatgpt.com/s/sharepet_6b27af15f4848191921ac76ccc7d38b6",
+    "spritesheetSha256": "7b1c464eddea0761a1a6256be0c8a9af1b77fe5b0fc5c0503106942e50764a81"
+  },
+  "calian": {
+    "url": "https://chatgpt.com/s/sharepet_6b27af1af328819191974fc0af9f865a",
+    "spritesheetSha256": "54e34de7e5a8e8f7026c2a7c73bcd5a742dd2c74f1def8bfd48e5dccf08a2d0c"
+  },
+  "scarlet": {
+    "url": "https://chatgpt.com/s/sharepet_6b27b51e8f7c8191ad54daa044229801",
+    "spritesheetSha256": "f94405dc13396f703b600f4462342d5928ec7716461c86ad96551fec63b54840"
+  },
+  "sprout": {
+    "url": "https://chatgpt.com/s/sharepet_6b1dc9fbf8e48191a643be857851cfdc",
+    "spritesheetSha256": "1afe0cd9d765834ffb1ef2320f3d15bae7b4f3abe6073a1166cc623fb422d7c2"
+  },
+  "floaty": {
+    "url": "https://chatgpt.com/s/sharepet_6b1dc97960748191b95f21a1bb879ac5",
+    "spritesheetSha256": "2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28"
+  },
+  "ember": {
+    "url": "https://chatgpt.com/s/sharepet_6b27b510bc88819196870d45ea1e86f0",
+    "spritesheetSha256": "8ce0e3d81524b6e461d321319ba51d6bcfa24696439ecc9e669906dca4d52a1e"
+  },
+  "pocket-santa": {
+    "url": "https://chatgpt.com/s/sharepet_6b27b515af448191906908df297f49a3",
+    "spritesheetSha256": "ee6397c56d8d05bdbe9d39701789303109e33e4cfb84eda295a855fd674d3b48"
+  }
+}

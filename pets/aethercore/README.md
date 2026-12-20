@@ -8,7 +8,7 @@
 
 *A calm clockwork guardian built to keep decisions connected, drift visible, and governance coherent.*
 
-[**Install AetherCore**](https://senyo888.github.io/codex-pets/install/aethercore/)
+[**Install AetherCore**](https://senyo888.github.io/codex-pets/install/aethercore/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27af0bd32081918b2a4a93aa481aee)
 
 </div>
 

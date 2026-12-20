@@ -435,3 +435,21 @@
  .cp-bio{grid-area:bio}.cp-more{grid-area:more;margin-block:8px -8px}
  .cp-more a{font-size:.8rem}
 }
+
+/* Keep the desktop handoff primary and group the other destinations below it. */
+.cp-install .cp-platforms {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+}
+.cp-install .cp-platforms .button-wide { grid-column: 1 / -1; }
+.cp-install .cp-platforms a { padding-inline: 8px; gap: 7px; }
+.cp-install .cp-adopt {
+  background: rgba(89,186,243,.095);
+  border: 1px solid rgba(120,222,244,.55);
+  color: #a7eaff;
+}
+.cp-install .cp-adopt:hover { background: rgba(89,186,243,.19); }
+.cp-install #chatgpt-note { display: block; margin-bottom: 5px; color: #c7e2f2; }
+@media (max-width: 455px) {
+  .cp-install .cp-platforms { grid-template-columns: minmax(0, 1fr); }
+}

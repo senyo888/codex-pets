@@ -8,7 +8,7 @@
 
 *A tiny sky-blue house spirit with a windswept crest, a golden glint and a chat-bubble tail drifts along beside you.*
 
-[**Install Bubble**](https://senyo888.github.io/codex-pets/install/floaty/)
+[**Install Bubble**](https://senyo888.github.io/codex-pets/install/floaty/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b1dc97960748191b95f21a1bb879ac5)
 
 </div>
 
