@@ -48,21 +48,30 @@ p,.steps{color:var(--sub)}
 .action span{font-size:21px;line-height:1;font-weight:500}
 .quiet,.route{background:#12243cba;color:var(--ink);border-color:#85b1de56}
 .action:hover,.route:hover,.button:hover{filter:brightness(1.12);box-shadow:0 0 25px #77dff21a;transform:translateY(-2px)}
-.cosmos{position:relative;width:109%;margin-left:-1%;aspect-ratio:1.53;isolation:isolate}
-.rings{position:absolute;inset:0;background:url(orbit.svg) center/contain no-repeat;opacity:.94}
-.cosmos .spark{position:absolute;z-index:1}
-.sun{top:13%;left:34%;width:4%}.east{right:13%;top:21%;color:var(--mint);width:3.4%}.north{top:7%;left:61%;color:#dbfaff;width:2%}.south{bottom:10%;left:32%;width:2%;color:#bec7ff}
-.friend{position:absolute;width:32%;display:block;border-radius:48%;isolation:isolate}
-.friend:before{content:"";position:absolute;inset:-22%;background:radial-gradient(ellipse,rgb(var(--tint)/.4),transparent 66%);z-index:-1}
-.friend span{z-index:-1;position:absolute;left:0;right:0;height:16%;bottom:-6%;border:1.5px solid rgb(var(--tint)/.78);border-radius:50%;background:radial-gradient(ellipse at center,#071120aa 8%,rgb(var(--tint)/.18) 56%,rgb(var(--tint)/.38) 73%);box-shadow:0 5px 0 rgb(var(--tint)/.18),0 8px 30px rgb(var(--tint)/.3),inset 0 -2px 3px rgb(var(--tint)/.72)}
-.friend img,.guest img,.guide-art img{width:100%;height:auto;filter:drop-shadow(0 16px 9px #02071155)}
-.friend picture{transition:translate .3s ease}
-.friend:hover picture,.friend:focus-visible picture{translate:0 -8px}
-.floaty{left:3%;top:22%;width:32%;--tint:82 185 255;transform:rotate(-4deg)}
-.ember{left:31.7%;top:17%;width:40%;--tint:252 174 115;z-index:2}
-.sprout{right:2%;top:29%;width:29%;--tint:96 245 204}
-.ember span{bottom:-4%;height:17%}
-.sprout span{bottom:-2%}
+/* Keep the four profile links aligned with the Winter Lab platforms. */
+.winter-lab{position:relative;min-width:0;border-radius:20px;box-shadow:0 16px 48px #01091b55;background:#08152b}
+.winter-lab picture{border-radius:20px 20px 0 0;overflow:hidden}
+.winter-lab img{width:100%;height:auto}
+.lab-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.winter-lab:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #83daff4a;border-radius:inherit}
+.friend{position:relative;text-align:center;color:#d9ebff;text-decoration:none;font-weight:620;font-size:clamp(12px,1vw,15px);padding:10px 0 12px;line-height:22px}
+/* 1200 × 560 artwork, so a column spans 300 × 560 above its caption. */
+.friend:before{content:"";position:absolute;inset:auto 0 100%;aspect-ratio:300/560}
+.friend:is(:hover,:focus-visible){color:var(--mint);text-decoration:underline;text-underline-offset:4px}
+.friend:focus-visible:before{outline:2px solid #ffcf74;outline-offset:-5px;border-radius:18px}
+@media(max-width:377px){
+  .friend{font-size:11px;letter-spacing:-.025em}
+}
+@media(min-width:721px) and (max-width:920px){
+  .home .actions{gap:9px}
+  .home .action{font-size:14px;padding-inline:11px;gap:7px}
+}
+@media(min-width:721px){
+  .home .hero{grid-template-columns:minmax(0,44fr) minmax(0,56fr);column-gap:3%;min-height:0}
+  .home h1{font-size:clamp(32px,4.18vw,58px);margin-right:0}
+  .winter-lab{margin-block:32px}
+}
+.guest img,.guide-art img{width:100%;height:auto;filter:drop-shadow(0 16px 9px #02071155)}
 .section{padding-block:50px 68px}
 h2{font-size:clamp(31px,2.9vw,42px)}
 h3{font-size:clamp(23px,1.85vw,29px)}
@@ -211,7 +220,7 @@ nav{gap:21px;font-size:14px}.utilities{gap:9px}.reading{gap:5%}.action{padding:0
 .js .menu{display:flex}.js nav{display:none}.js nav.open{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);gap:4px 22px;padding:12px 0}
 .brand{height:68px;font-size:21px}.brand img{width:40px;height:40px}
 h1{font-size:5.1vw}.intro p{font-size:16px}.actions{gap:10px;margin-top:23px}.action{padding:0 14px;min-height:47px;font-size:14px}
-.cosmos{width:112%;margin-left:-5%}.hero{min-height:360px}
+.hero{min-height:360px}
 .pet-grid{gap:14px}.bio summary{font-size:19px;padding:10px 14px 15px}.category,.card-index{font-size:11px}
 .taplin .hero{grid-template-columns:40% 58%;padding-block:44px}.choice button{padding:0 7px;font-size:13px;gap:5px}
 .demo-note{font-size:12px}.taplin .action{padding:0 11px}.try{align-self:center}
@@ -224,7 +233,7 @@ h1{font-size:5.1vw}.intro p{font-size:16px}.actions{gap:10px;margin-top:23px}.ac
 .intro{text-align:center;padding:0;max-width:500px;margin:auto}.intro .overline,.actions,.wordmark{justify-content:center}
 h1{font-size:clamp(32px,9.25vw,54px);margin:14px 0 0;letter-spacing:-.038em}
 .intro p{margin:16px auto 0;font-size:16px;text-wrap:balance}.intro .overline{font-size:10px;gap:7px}
-.cosmos{margin:20px auto 0;width:min(100%,455px)}
+.winter-lab{margin:24px auto 0;width:min(100%,580px)}
 .taplin .hero{gap:30px}.try{max-width:490px}
 .taplin h1{font-size:clamp(37px,10.45vw,54px)}.wordmark{font-size:24px}.wordmark img{width:36px;height:36px}
 .section{padding:34px 0 48px}
@@ -261,10 +270,9 @@ footer>div{gap:14px}footer .brand{width:100%}
 }
 @media(prefers-reduced-motion:reduce){
 *,*:before,*:after{transition:none!important;animation:none!important}
-.friend:hover picture,.action:hover,.button:hover{translate:none;transform:none}
+.action:hover,.button:hover{translate:none;transform:none}
 }
 .paused *{transition:none!important;animation:none!important}
-.paused .friend:hover picture{translate:none}
 @media(forced-colors:active){em{-webkit-text-fill-color:currentColor}.pet-card,.action,button{border:1px solid ButtonText}}
 
 
@@ -314,7 +322,7 @@ footer>div{gap:14px}footer .brand{width:100%}
  .handbook{padding:28px 0 42px;font-size:1rem}.guide-title .overline{font-size:10px;letter-spacing:.1em}
  .handbook pre,.atlas-table{padding:12px 14px}.guide-title{gap:4px}
  .home .hero,.taplin .hero{padding-top:28px;padding-bottom:20px}
- .home .cosmos{margin-top:8px;max-width:352px}.intro p{margin-top:12px}
+ .intro p{margin-top:12px}
  .intro .actions{margin-top:19px}.taplin .hero{gap:21px}
  .section{padding-block:28px 42px}.source-note{font-size:13px;margin-top:12px}
  .home .filters{display:flex;gap:6px;flex-wrap:wrap}
