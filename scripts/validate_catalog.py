@@ -360,7 +360,7 @@ def validate_maintainer_exception(
 
 
 def validate_package(
-    pet: dict[str, object], errors: list[str]
+    pet: dict[str, object], errors: list[str], links: dict[str, str] | None = None
 ) -> tuple[str, str]:
     """Validate one package and return its README and site preview tokens."""
     pet_id = str(pet["id"])
@@ -476,13 +476,78 @@ def validate_package(
         add_error(errors, f"per-pet README preview contract mismatch: {pet_id}")
     if f"[**Install {pet['displayName']}**]({pet['installPage']})" not in readme_text:
         add_error(errors, f"per-pet README install page mismatch: {pet_id}")
+    if links is not None:
+        check_adoption(readme_text, links.get(pet_id), f"pets/{pet_id}/README.md", errors)
     validate_deep_link(readme_text, pet, f"pets/{pet_id}/README.md", errors)
 
     return package_token, sha256(site_preview)[:12]
 
 
+def adoption_links(pets: list[dict[str, object]], errors: list[str]) -> dict[str, str]:
+    """Keep each optional public share tied to a published pet and its artwork."""
+    records = read_json(ROOT / "docs" / "chatgpt-adoptions.json", errors)
+    if not isinstance(records, dict):
+        add_error(errors, "expected ChatGPT adoption links keyed by pet ID")
+        return {}
+    sheets = {pet["id"]: pet["sha256"] for pet in pets}
+    links: dict[str, str] = {}
+    for pet_id, record in records.items():
+        if pet_id not in sheets or not isinstance(record, dict):
+            add_error(errors, f"invalid ChatGPT adoption record: {pet_id}")
+            continue
+        exact_keys(record, {"url", "spritesheetSha256"}, f"adoption {pet_id}", errors)
+        if record.get("spritesheetSha256") != sheets[pet_id]:
+            add_error(errors, f"recheck ChatGPT adoption after artwork change: {pet_id}")
+        url = record.get("url")
+        if not isinstance(url, str) or not re.fullmatch(r"https://chatgpt\.com/s/sharepet_[0-9a-f]{32}", url):
+            add_error(errors, f"invalid ChatGPT share URL: {pet_id}")
+        elif url in links.values():
+            add_error(errors, f"duplicate ChatGPT share URL: {pet_id}")
+        else:
+            links[pet_id] = url
+    return links
+
+
+class AdoptionAnchors(HTMLParser):
+    """Collect real adoption anchors, including their visible link text."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.hrefs: list[str] = []
+        self.href: str | None = None
+        self.text = ""
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "a":
+            self.href = dict(attrs).get("href") or ""
+            self.text = ""
+
+    def handle_data(self, data: str) -> None:
+        if self.href is not None:
+            self.text += data
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "a" and self.href is not None:
+            if " ".join(self.text.split()) == "Adopt in ChatGPT":
+                self.hrefs.append(self.href)
+            self.href = None
+
+
+def check_adoption(text: str, url: str | None, label: str, errors: list[str]) -> None:
+    """Require the one approved link when available and reject stray snapshots."""
+    if label.endswith(".md"):
+        found = re.findall(r"\[\*\*Adopt in ChatGPT\*\*\]\(([^)]+)\)", text)
+    else:
+        anchors = AdoptionAnchors()
+        anchors.feed(text)
+        anchors.close()
+        found = anchors.hrefs
+    if found != ([url] if url else []) or text.count("sharepet_") != int(bool(url)):
+        add_error(errors, f"ChatGPT adoption mismatch: {label}")
+
+
 def validate_root_readme(
-    pets: list[dict[str, object]], package_tokens: dict[str, str], errors: list[str]
+    pets: list[dict[str, object]], package_tokens: dict[str, str], links: dict[str, str], errors: list[str]
 ) -> None:
     """Validate all catalogue-derived surfaces in the root README."""
     path = ROOT / "README.md"
@@ -555,7 +620,7 @@ def validate_root_readme(
     installer_rows = re.findall(
         (
             r"^\| ([^|]+?) \| `([^`]+)` \| \[Open installer\]\((https://[^)]+)\) "
-            r"\| \[Read README\]\(pets/([^/]+)/README\.md\) \|$"
+            r"\| ([^|]+) \| \[Read README\]\(pets/([^/]+)/README\.md\) \|$"
         ),
         text,
         re.M,
@@ -565,11 +630,12 @@ def validate_root_readme(
             str(pet["displayName"]),
             str(pet["id"]),
             str(pet["installPage"]),
+            f"[Adopt in ChatGPT]({links[pet['id']]})" if pet["id"] in links else "—",
             str(pet["id"]),
         )
         for pet in pets
     ]
-    if installer_rows != expected_installers:
+    if installer_rows != expected_installers or text.count("sharepet_") != len(links):
         add_error(errors, "README installer table mismatch")
     if "PET_ID=aetherwing # choose an ID from the table above" not in text:
         add_error(errors, "README manual-install ID guidance mismatch")
@@ -601,7 +667,7 @@ def still_token(pet_id: str) -> str:
 
 
 def validate_site_index(
-    pets: list[dict[str, object]], site_tokens: dict[str, str], errors: list[str]
+    pets: list[dict[str, object]], site_tokens: dict[str, str], links: dict[str, str], errors: list[str]
 ) -> None:
     """Validate landing-page cards against canonical catalogue presentation."""
     path = SITE_ROOT / "index.html"
@@ -622,8 +688,10 @@ def validate_site_index(
 
     for (block, _class_id, _data_id), pet in zip(cards, pets):
         pet_id = str(pet["id"])
+        check_adoption(block, links.get(pet_id), f"card {pet_id}", errors)
         presentation = pet["presentation"]
         token = site_tokens[pet_id]
+        destination = " in Codex" if pet_id in links else ""
         required_snippets = (
             f'<source media="(prefers-reduced-motion: reduce)" srcset="./assets/{pet_id}-preview.png?v={still_token(pet_id)}">',
             f'src="./assets/{pet_id}-preview.gif?v={token}" alt="{presentation["previewAlt"]}"',
@@ -633,7 +701,7 @@ def validate_site_index(
             f'{"Reviewed" if has_reviewed_exception(pet) else "Validated"} v{pet["spriteVersionNumber"]}',
             f'<p class="pet-role">{text_value(presentation["shortRole"])}</p>',
             f'<p class="pet-description">{text_value(presentation["summary"])}</p>',
-            f'href="./install/{pet_id}/">Install {text_value(pet["displayName"])}</a>',
+            f'href="./install/{pet_id}/">Install {text_value(pet["displayName"])}{destination}</a>',
         )
         for snippet in required_snippets:
             if snippet not in block:
@@ -657,7 +725,7 @@ def validate_site_index(
 
 
 def validate_installer(
-    pet: dict[str, object], site_token: str, errors: list[str]
+    pet: dict[str, object], site_token: str, url: str | None, errors: list[str]
 ) -> None:
     """Validate one installer page against canonical package and site truth."""
     pet_id = str(pet["id"])
@@ -682,6 +750,7 @@ def validate_installer(
     for snippet in required_snippets:
         if snippet not in text:
             add_error(errors, f"installer contract mismatch for {pet_id}: missing {snippet}")
+    check_adoption(text, url, f"installer {pet_id}", errors)
     validate_deep_link(text, pet, f"site/install/{pet_id}/index.html", errors)
     if has_reviewed_exception(pet) and (
         "Some leftward looks face right" not in text
@@ -834,17 +903,19 @@ def main() -> int:
         errors,
     )
 
+    links = adoption_links(typed_pets, errors)
     package_tokens: dict[str, str] = {}
     site_tokens: dict[str, str] = {}
     for pet in typed_pets:
-        package_token, site_token = validate_package(pet, errors)
+        package_token, site_token = validate_package(pet, errors, links)
         package_tokens[str(pet["id"])] = package_token
         site_tokens[str(pet["id"])] = site_token
 
-    validate_root_readme(typed_pets, package_tokens, errors)
-    validate_site_index(typed_pets, site_tokens, errors)
+    validate_root_readme(typed_pets, package_tokens, links, errors)
+    validate_site_index(typed_pets, site_tokens, links, errors)
     for pet in typed_pets:
-        validate_installer(pet, site_tokens[str(pet["id"])], errors)
+        pet_id = str(pet["id"])
+        validate_installer(pet, site_tokens[pet_id], links.get(pet_id), errors)
 
     site_discovery.validate(SITE_ROOT, typed_pets, errors)
     html_checked = validate_html_references(errors)

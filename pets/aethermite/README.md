@@ -8,7 +8,7 @@
 
 *A premium dimensional Humidity Intelligence champion with a layered mechanical shell and luminous environmental core.*
 
-[**Install AetherMite**](https://senyo888.github.io/codex-pets/install/aethermite/)
+[**Install AetherMite**](https://senyo888.github.io/codex-pets/install/aethermite/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27af18089481918a3a4cb97ea19072)
 
 </div>
 

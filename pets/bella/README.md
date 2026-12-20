@@ -8,7 +8,7 @@
 
 *A premium dimensional crystalline coherence guardian with layered depth, graceful flight, and a precise eye for truth.*
 
-[**Install Bella**](https://senyo888.github.io/codex-pets/install/bella/)
+[**Install Bella**](https://senyo888.github.io/codex-pets/install/bella/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27af13b5a8819187005b08434cf2c9)
 
 </div>
 

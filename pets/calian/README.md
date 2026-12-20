@@ -8,7 +8,7 @@
 
 *A composed tactical guardian and one half of a sister act of unmatched diligence, known for calm judgement, deliberate control, and exact follow-through.*
 
-[**Install Calian**](https://senyo888.github.io/codex-pets/install/calian/)
+[**Install Calian**](https://senyo888.github.io/codex-pets/install/calian/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27af1af328819191974fc0af9f865a)
 
 </div>
 

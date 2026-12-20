@@ -8,7 +8,7 @@
 
 *A poised CGI guardian and one half of a sister act of unmatched diligence, built to trace drift and carry every correction to verified closure.*
 
-[**Install Scarlet**](https://senyo888.github.io/codex-pets/install/scarlet/)
+[**Install Scarlet**](https://senyo888.github.io/codex-pets/install/scarlet/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27b51e8f7c8191ad54daa044229801)
 
 </div>
 

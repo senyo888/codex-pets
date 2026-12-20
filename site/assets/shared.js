@@ -46,8 +46,9 @@
     let n=0;
     for (const item of cards) {
       const bio = $('.bio',item);
+      const installer = $('.button-install',item).getAttribute('aria-label');
       item.hidden = Boolean((filter && bio.dataset.role !== filter) ||
-        !norm(item.textContent).includes(q));
+        !norm(item.textContent + ' ' + installer).includes(q));
       if(!item.hidden) n++;
     }
     for (const b of filters) b.setAttribute('aria-pressed',String(filter===b.dataset.filter));

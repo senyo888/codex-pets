@@ -8,7 +8,7 @@
 
 *A little vinyl Santa with a heavy gift sack, a cheerful wave and a determined waddle.*
 
-[**Install Pocket Santa**](https://senyo888.github.io/codex-pets/install/pocket-santa/)
+[**Install Pocket Santa**](https://senyo888.github.io/codex-pets/install/pocket-santa/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27b515af448191906908df297f49a3)
 
 </div>
 

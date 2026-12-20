@@ -83,6 +83,20 @@ content merge in the same pull request. Do not introduce a silent website-lag st
 The short post-merge deployment window closes only after the Pages run succeeds and
 the live routes are read back.
 
+## Adopt in ChatGPT
+
+[Shared pet links](chatgpt-adoptions.json) map a catalogue ID to its approved
+public ChatGPT URL and the SHA-256 of the matching desktop artwork. A pet without
+a verified link keeps its desktop installer and displays a dash in the README’s
+ChatGPT column. The catalogue schema and runtime files stay independent of sharing.
+
+Use the same link on the card, installer, pet README, root README and wiki.
+The catalogue validator checks the local copies and artwork pins. Check the wiki
+and live links separately. After any artwork change, open the link signed out,
+verify the pet name and adoption prompt, and compare the decoded image with the
+current atlas. Replace or remove stale links across all surfaces before publishing.
+Never construct a share URL from a pet ID.
+
 ## Search and shared links
 
 Use one canonical HTTPS directory URL per page under the project’s Pages URL.

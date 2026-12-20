@@ -8,7 +8,7 @@
 
 *A flight-first guardian of deterministic control, architectural discipline, and truth-backed runtime behaviour.*
 
-[**Install AetherWing**](https://senyo888.github.io/codex-pets/install/aetherwing/)
+[**Install AetherWing**](https://senyo888.github.io/codex-pets/install/aetherwing/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27b51a93c88191a34b37c52500472c)
 
 </div>
 

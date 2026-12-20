@@ -30,7 +30,7 @@ Preview free animated pets for the Codex desktop app. Choose a companion, explor
 
 *12 distinct companions, each shipped as a transparent and inspectable v2 package.*
 
-[**Browse the catalogue**](https://senyo888.github.io/codex-pets/) · [**Home Assistant with Taplin**](#bring-codex-pets-to-home-assistant-with-taplin) · [**Add Your Pet**](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
+[**Browse the catalogue**](https://senyo888.github.io/codex-pets/) · [**Adopt in ChatGPT**](#install-a-pet) · [**Home Assistant with Taplin**](#bring-codex-pets-to-home-assistant-with-taplin) · [**Add Your Pet**](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
 
 </div>
 
@@ -68,24 +68,26 @@ Calian and Scarlet form a sister act of unmatched diligence: Calian isolates dec
 
 ## Install a pet
 
-Choose a pet below, then **Open in Codex**. Allow your browser to open the desktop app if it asks. If the app doesn’t open, try **Installer did not open?** or save both files under **Manual download**. You can check the creator’s notes and artwork credits in each pet’s README.
+**In ChatGPT**, choose **Adopt in ChatGPT** next to your pet. Sign in if asked, check the name on the shared pet page and confirm adoption. No files are needed. Áureo is available for Codex desktop only.
 
-| Pet | ID | Installer | README |
-| --- | --- | --- | --- |
-| Bella | `bella` | [Open installer](https://senyo888.github.io/codex-pets/install/bella/) | [Read README](pets/bella/README.md) |
-| AetherWing | `aetherwing` | [Open installer](https://senyo888.github.io/codex-pets/install/aetherwing/) | [Read README](pets/aetherwing/README.md) |
-| AetherCore | `aethercore` | [Open installer](https://senyo888.github.io/codex-pets/install/aethercore/) | [Read README](pets/aethercore/README.md) |
-| AetherMite | `aethermite` | [Open installer](https://senyo888.github.io/codex-pets/install/aethermite/) | [Read README](pets/aethermite/README.md) |
-| Aetherbite | `aetherbite` | [Open installer](https://senyo888.github.io/codex-pets/install/aetherbite/) | [Read README](pets/aetherbite/README.md) |
-| Calian | `calian` | [Open installer](https://senyo888.github.io/codex-pets/install/calian/) | [Read README](pets/calian/README.md) |
-| Scarlet | `scarlet` | [Open installer](https://senyo888.github.io/codex-pets/install/scarlet/) | [Read README](pets/scarlet/README.md) |
-| Áureo | `aureo` | [Open installer](https://senyo888.github.io/codex-pets/install/aureo/) | [Read README](pets/aureo/README.md) |
-| Sprout | `sprout` | [Open installer](https://senyo888.github.io/codex-pets/install/sprout/) | [Read README](pets/sprout/README.md) |
-| Bubble | `floaty` | [Open installer](https://senyo888.github.io/codex-pets/install/floaty/) | [Read README](pets/floaty/README.md) |
-| Ember | `ember` | [Open installer](https://senyo888.github.io/codex-pets/install/ember/) | [Read README](pets/ember/README.md) |
-| Pocket Santa | `pocket-santa` | [Open installer](https://senyo888.github.io/codex-pets/install/pocket-santa/) | [Read README](pets/pocket-santa/README.md) |
+**On Codex desktop**, choose **Open installer**, then **Open in Codex**. Allow your browser to open the app if it asks. If the app doesn’t open, try **Installer did not open?** or save both files under **Manual download**. Each pet’s README includes creator notes and artwork credits.
 
-After installation, open **Settings → Pets**, choose your companion, and wake it with `/pet`.
+| Pet | ID | Codex desktop | ChatGPT | README |
+| --- | --- | --- | --- | --- |
+| Bella | `bella` | [Open installer](https://senyo888.github.io/codex-pets/install/bella/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27af13b5a8819187005b08434cf2c9) | [Read README](pets/bella/README.md) |
+| AetherWing | `aetherwing` | [Open installer](https://senyo888.github.io/codex-pets/install/aetherwing/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27b51a93c88191a34b37c52500472c) | [Read README](pets/aetherwing/README.md) |
+| AetherCore | `aethercore` | [Open installer](https://senyo888.github.io/codex-pets/install/aethercore/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27af0bd32081918b2a4a93aa481aee) | [Read README](pets/aethercore/README.md) |
+| AetherMite | `aethermite` | [Open installer](https://senyo888.github.io/codex-pets/install/aethermite/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27af18089481918a3a4cb97ea19072) | [Read README](pets/aethermite/README.md) |
+| Aetherbite | `aetherbite` | [Open installer](https://senyo888.github.io/codex-pets/install/aetherbite/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27af15f4848191921ac76ccc7d38b6) | [Read README](pets/aetherbite/README.md) |
+| Calian | `calian` | [Open installer](https://senyo888.github.io/codex-pets/install/calian/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27af1af328819191974fc0af9f865a) | [Read README](pets/calian/README.md) |
+| Scarlet | `scarlet` | [Open installer](https://senyo888.github.io/codex-pets/install/scarlet/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27b51e8f7c8191ad54daa044229801) | [Read README](pets/scarlet/README.md) |
+| Áureo | `aureo` | [Open installer](https://senyo888.github.io/codex-pets/install/aureo/) | — | [Read README](pets/aureo/README.md) |
+| Sprout | `sprout` | [Open installer](https://senyo888.github.io/codex-pets/install/sprout/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b1dc9fbf8e48191a643be857851cfdc) | [Read README](pets/sprout/README.md) |
+| Bubble | `floaty` | [Open installer](https://senyo888.github.io/codex-pets/install/floaty/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b1dc97960748191b95f21a1bb879ac5) | [Read README](pets/floaty/README.md) |
+| Ember | `ember` | [Open installer](https://senyo888.github.io/codex-pets/install/ember/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27b510bc88819196870d45ea1e86f0) | [Read README](pets/ember/README.md) |
+| Pocket Santa | `pocket-santa` | [Open installer](https://senyo888.github.io/codex-pets/install/pocket-santa/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27b515af448191906908df297f49a3) | [Read README](pets/pocket-santa/README.md) |
+
+After installing in Codex, open **Settings → Pets**, choose your companion, and wake it with `/pet`.
 
 ### Manual installation
 
@@ -194,7 +196,7 @@ codex-pets/
 
 - **Codex desktop app:** v2 packages with the full floating-pet animation and look-direction contract.
 - **Codex CLI:** compatible terminals can select locally installed custom pets with `/pets`.
-- **ChatGPT web:** custom uploads use a separate upload contract, so these packages target desktop and compatible CLI use.
+- **ChatGPT** supports [shared adoption links](#install-a-pet) for 11 pets. Adopting a pet there leaves your Codex desktop and Taplin choices unchanged.
 
 See the [Pets documentation](https://learn.chatgpt.com/docs/pets?surface=app) for current platform availability and controls.
 

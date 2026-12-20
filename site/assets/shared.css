@@ -328,3 +328,23 @@ footer>div{gap:14px}footer .brand{width:100%}
  .section{padding-block:34px 44px}.intro{padding-block:32px}.taplin .hero{padding-block:36px}
  .taplin .actions .action{font-size:13px;padding-inline:10px}
 }
+
+.with-adoption .button-adopt{color:#a7eaff;background:#59baf318;border-color:#78def48c}
+.with-adoption .button-adopt:hover{background:#59baf32e}
+.with-adoption .button,.with-adoption .route{padding-inline:8px}
+.detail .with-adoption{grid-template-columns:1.2fr 1fr;gap:9px}
+.detail .with-adoption .button-install,.detail .with-adoption .button-adopt{grid-column:1/-1}
+.detail .with-adoption .route,.detail .with-adoption .button-package{font-size:14px;gap:6px;min-height:44px}
+@media(max-width:360px){
+  .detail .with-adoption{grid-template-columns:1fr}
+}
+@media(max-height:800px){
+  .detail:has(.with-adoption) .pet-visual{padding-block:4px;min-height:132px}
+  .detail:has(.with-adoption) .pet-visual img{width:114px}
+  .detail:has(.with-adoption) .pet-content{padding:8px 18px 14px}
+  .detail:has(.with-adoption) .pet-traits,.detail:has(.with-adoption) .meet{margin-block:9px}
+}
+
+/* Native disclosure is the fallback when the profile dialog is unavailable. */
+.pet-card:has(.bio[open]){grid-column:1/-1;max-width:445px;justify-self:center;width:100%}
+.bio[open] .pet-heading{flex-wrap:wrap;gap:4px 12px}

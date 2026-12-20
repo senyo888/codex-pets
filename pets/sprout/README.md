@@ -8,7 +8,7 @@
 
 *A mint-green seedling that greets you with a curious tilt of its leaves.*
 
-[**Install Sprout**](https://senyo888.github.io/codex-pets/install/sprout/)
+[**Install Sprout**](https://senyo888.github.io/codex-pets/install/sprout/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b1dc9fbf8e48191a643be857851cfdc)
 
 </div>
 

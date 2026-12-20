@@ -8,7 +8,7 @@
 
 *Humidity Intelligence's cinematic dimensional systems tinkerer, with crystalline wings, layered articulated armour, and expressive motion.*
 
-[**Install Aetherbite**](https://senyo888.github.io/codex-pets/install/aetherbite/)
+[**Install Aetherbite**](https://senyo888.github.io/codex-pets/install/aetherbite/) · [**Adopt in ChatGPT**](https://chatgpt.com/s/sharepet_6b27af15f4848191921ac76ccc7d38b6)
 
 </div>
 
