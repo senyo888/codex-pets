@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070f20">
+<title>Codex pet sprite sheets explained | Codex Pets</title>
+<meta name="description" content="Build a transparent v2 sprite sheet. Check the 8 × 11 layout, 192 × 208 cells, neutral pose and 16 look directions before sharing your pet.">
+<link rel="canonical" href="https://senyo888.github.io/codex-pets/guides/sprite-sheet/">
+<meta property="og:site_name" content="Codex Pets">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://senyo888.github.io/codex-pets/guides/sprite-sheet/">
+<meta property="og:title" content="Codex pet sprite sheets explained | Codex Pets">
+<meta property="og:description" content="Build a transparent v2 sprite sheet. Check the 8 × 11 layout, 192 × 208 cells, neutral pose and 16 look directions before sharing your pet.">
+<meta property="og:image" content="https://senyo888.github.io/codex-pets/assets/share/sprite-sheet.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AetherWing beside the v2 layout with eight columns, eleven rows and sixteen looks">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Codex pet sprite sheets explained | Codex Pets">
+<meta name="twitter:description" content="Build a transparent v2 sprite sheet. Check the 8 × 11 layout, 192 × 208 cells, neutral pose and 16 look directions before sharing your pet.">
+<meta name="twitter:image" content="https://senyo888.github.io/codex-pets/assets/share/sprite-sheet.png">
+<meta name="twitter:image:alt" content="AetherWing beside the v2 layout with eight columns, eleven rows and sixteen looks">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://senyo888.github.io/codex-pets/#site",
+      "name": "Codex Pets",
+      "url": "https://senyo888.github.io/codex-pets/"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://senyo888.github.io/codex-pets/guides/sprite-sheet/#page",
+      "name": "Codex pet sprite sheets explained | Codex Pets",
+      "url": "https://senyo888.github.io/codex-pets/guides/sprite-sheet/",
+      "description": "Build a transparent v2 sprite sheet. Check the 8 × 11 layout, 192 × 208 cells, neutral pose and 16 look directions before sharing your pet.",
+      "inLanguage": "en-GB",
+      "image": "https://senyo888.github.io/codex-pets/assets/share/sprite-sheet.png",
+      "isPartOf": {
+        "@id": "https://senyo888.github.io/codex-pets/#site"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codex Pets",
+            "item": "https://senyo888.github.io/codex-pets/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Codex pet sprite sheets explained",
+            "item": "https://senyo888.github.io/codex-pets/guides/sprite-sheet/"
+          }
+        ]
+      },
+      "headline": "Codex pet sprite sheets explained",
+      "author": {
+        "@type": "Organization",
+        "name": "Codex Pets",
+        "url": "https://github.com/senyo888/codex-pets"
+      }
+    }
+  ]
+}
+</script>
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="../../assets/brand/codex-pets-logo.png">
+<link rel="stylesheet" href="../../assets/shared.css">
+<script defer src="../../assets/shared.js"></script>
+
+</head>
+<body class="guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+<div class="wrap bar">
+<a class="brand" href="../../"><img src="../../assets/brand/codex-pets-logo.png" alt="" width="46" height="46">Codex Pets</a>
+<nav id="nav" aria-label="Main">
+<a href="../../#catalogue">Meet the pets</a>
+<a  href="../../taplin/"><img src="../../assets/taplin.svg" width="20" height="20" alt="">Taplin</a>
+<a href="../../#create">Create a pet</a>
+<a aria-current="page" href="../../#guides">Guides</a>
+</nav>
+<div class="utilities">
+<button class="circle pause" hidden aria-label="Pause animations" title="Pause animations">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="bars" d="M8 5v14m8-14v14" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path class="play" d="M6 3L21 12 6 21Z" fill="currentColor"/></svg>
+</button>
+<a class="repo" href="https://github.com/senyo888/codex-pets" aria-label="Codex Pets on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 2 3 6.4 7 1-5 5 1.2 7L12 18l-6.2 3.4L7 14.4l-5-5 7-1Z"/></svg>GitHub <span aria-hidden="true">↗</span></a>
+<button class="circle menu" hidden aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+</div></header>
+<main class="wrap" id="main"><article class="handbook">
+<header class="guide-title"><div><a class="overline" href="../../#guides">← Codex Pets guides</a><h1>Codex pet sprite sheets explained</h1></div>
+<img width="192" height="208" src="../../assets/aetherwing-preview.png?v=94accc12b55a" alt="AetherWing"></header>
+<p>A desktop pet uses one transparent sheet for movement and expressions. A matching <code>pet.json</code> tells Codex which sheet to read. Here’s how the v2 layout fits together.</p>
+<h2>Check the grid</h2>
+<p>Use a <b>1536 × 2288</b> canvas with <b>eight columns and eleven rows</b>. Each cell is 192 × 208 pixels. Keep the same scale and baseline from frame to frame. Leave unused cells transparent.</p>
+<div class="atlas-table"><table><thead><tr><th>Row</th><th>What belongs here</th></tr></thead><tbody>
+<tr><td>1</td><td>Six idle frames followed by a neutral pose</td></tr>
+<tr><td>2–3</td><td>Running right, then running left</td></tr>
+<tr><td>4–5</td><td>Waving, then jumping</td></tr>
+<tr><td>6–9</td><td>Failed, waiting, running and review poses</td></tr>
+<tr><td>10–11</td><td>Sixteen looks, clockwise from straight up</td></tr></tbody></table></div>
+<p>Check the four compass points first. Reading left to right, positions 1, 5, 9 and 13 in the last two rows should look up, right, down and left. Compare <a href="https://github.com/senyo888/codex-pets/blob/main/pets/ember/qa/look-directions.png">Ember’s look directions</a>.</p>
+<h2>Match the filenames</h2>
+<p>For a WebP sheet called <code>spritesheet.webp</code>, a simple <code>pet.json</code> looks like this. Replace the example name, ID and description with your own.</p>
+<pre><code>{
+  "id": "pip",
+  "displayName": "Pip",
+  "description": "A little hedgehog in yellow wellies.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}</code></pre>
+<p>Use the same ID for the folder. Check for clipped feet, stray pixels and backgrounds that should be transparent. Review the <a href="https://github.com/senyo888/codex-pets/blob/main/CONTRIBUTING.md#acceptance-bar">acceptance checks</a> before sharing.</p>
+<h2>More guides</h2><div class="guide-list"><a href="../install/">How to install Codex pets</a><a href="../create/">How to create a custom Codex pet</a></div>
+</article></main>
+<footer class="wrap">
+<div><a class="brand" href="../../"><img src="../../assets/brand/codex-pets-logo.png" alt="" width="36" height="36">Codex Pets</a>
+<a href="../../#standards">Standards</a><a href="../../#create">Contribute</a><a href="../../taplin/">Taplin</a>
+<a href="https://github.com/senyo888/codex-pets">GitHub ↗</a></div>
+<p>Independent community projects. No affiliation with OpenAI or Home Assistant.</p>
+<p>Pet artwork by <a href="https://github.com/senyo888/codex-pets">Senyo</a> and <a href="https://github.com/senyo888/codex-pets/blob/main/pets/aureo/README.md">@0MartinSmith0 (Áureo)</a> via Codex Pets, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Previews are cropped to frames, scaled and arranged for display. <a href="../../assets/TAPLIN-LICENSE.txt">Taplin software licence</a></p>
+</footer>
+</body></html>

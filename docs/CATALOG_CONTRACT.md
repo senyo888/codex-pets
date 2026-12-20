@@ -83,6 +83,23 @@ content merge in the same pull request. Do not introduce a silent website-lag st
 The short post-merge deployment window closes only after the Pages run succeeds and
 the live routes are read back.
 
+## Search and shared links
+
+Use one canonical HTTPS directory URL per page under the project’s Pages URL.
+An installer keeps its catalogue URL even when the pet’s display name changes.
+Give each page a distinct title, description and 1200 × 630 PNG in
+`site/assets/share/`. Use the pet ID, guide slug, `catalogue` or `taplin`
+as the image basename. Keep the Open Graph and X fields, descriptive image
+text and JSON-LD consistent with the visible content and creator credits.
+The homepage item list follows catalogue order. Installer scripts are limited
+to non-executable JSON-LD. Desktop handoff and manual downloads must work
+independently of any dashboard guide.
+
+When pages change, run `python3 scripts/site_discovery.py --write-sitemap`
+and review `site/sitemap.xml`. Run `python3 scripts/validate_catalog.py` to
+check discovery metadata, sitemap membership, assets and package identity.
+Review shared images visually as well. Verify the deployed links separately.
+
 ## Preview cache busting
 
 Use this exact token:

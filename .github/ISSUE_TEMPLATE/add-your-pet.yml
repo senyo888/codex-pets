@@ -1,63 +1,23 @@
 name: Add Your Pet
-description: Share a pet idea, artwork, atlas, or package and get a clear next step.
+description: Suggest a pet, share work in progress or send a finished package for review.
 title: "[Pet submission] "
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping the collection grow. You do not need a finished package to start.
+        **One issue per pet.** Include your pet’s name in the title. If you can reply to an existing issue for your pet, add your request there.
 
-        GitHub issues are public. Do not include tokens, private download links, local file paths, personal information, or artwork you cannot share publicly.
+        Ideas are welcome. You can also ask for a Taplin Special Guest appearance below.
+
+        **This issue is public.** Leave out personal details, local paths, tokens, private links and artwork you don’t have permission to share.
 
   - type: input
     id: pet-name
     attributes:
       label: Pet name
-      description: What should people see in the catalogue?
-      placeholder: "Example: Orbit"
+      placeholder: Pip
     validations:
       required: true
-
-  - type: input
-    id: pet-id
-    attributes:
-      label: Proposed pet ID
-      description: Optional. Use lowercase letters, numbers, and hyphens; a maintainer will confirm availability.
-      placeholder: "Example: orbit"
-
-  - type: textarea
-    id: canonical-description
-    attributes:
-      label: Canonical one-sentence description
-      description: Describe the package identity in one sentence suitable for installer metadata.
-      placeholder: A clear sentence describing the pet and its purpose.
-    validations:
-      required: true
-
-  - type: input
-    id: short-role
-    attributes:
-      label: Short role
-      description: A compact public role for the catalogue card.
-      placeholder: "Example: Orbital systems scout"
-    validations:
-      required: true
-
-  - type: input
-    id: traits
-    attributes:
-      label: Three defining traits
-      description: Provide exactly three short traits, separated by commas.
-      placeholder: "Example: Curious, precise, resilient"
-    validations:
-      required: true
-
-  - type: textarea
-    id: personality
-    attributes:
-      label: Personality, design, and motion
-      description: Tell us what makes the pet distinctive and how it should feel in motion.
-      placeholder: Optional longer-form personality and visual direction.
 
   - type: dropdown
     id: readiness
@@ -65,9 +25,19 @@ body:
       label: What do you have today?
       options:
         - An idea or early concept
-        - Shareable artwork or animation
-        - A v2 atlas in progress
+        - Artwork or animation
+        - A v2 sprite sheet in progress
         - A complete package ready for review
+        - A pet already in the catalogue
+    validations:
+      required: true
+
+  - type: textarea
+    id: canonical-description
+    attributes:
+      label: Describe your pet in one sentence
+      description: If you have a `pet.json` file, use its description.
+      placeholder: A tiny hedgehog in yellow wellies peeks out of a pumpkin and waves.
     validations:
       required: true
 
@@ -75,37 +45,101 @@ body:
     id: materials
     attributes:
       label: Artwork or package
-      description: Drag public files here, add a public link, or explain what still needs to be created.
-      placeholder: Attach files or paste public links. Do not use private or expiring links.
+      description: |
+        Attach files or share a public link. For a finished package, link the version you want reviewed.
+        For an idea, tell us what still needs making. For a listed pet, paste its catalogue link.
+      placeholder: Add your files, a public link or a short note.
     validations:
       required: true
 
   - type: input
     id: attribution
     attributes:
-      label: Attribution
-      description: Name or GitHub handle that should receive credit, plus the source if it is not entirely your own work.
-      placeholder: "Example: @username — original artwork"
+      label: Who should we credit?
+      description: Give a public name or GitHub handle and credit any other sources.
+      placeholder: "@your-handle — original design and animation"
     validations:
       required: true
 
-  - type: dropdown
-    id: help
+  - type: markdown
     attributes:
-      label: What help do you need?
-      options:
-        - Help planning the package
-        - Help understanding the v2 atlas requirements
-        - Review of an atlas or partial package
-        - Final review before a pull request
+      value: |
+        ### Meet your pet
+        Give us a feel for how your pet might look on a catalogue card.
+
+  - type: input
+    id: short-role
+    attributes:
+      label: Short role
+      placeholder: Pumpkin patch lookout
+    validations:
+      required: true
+
+  - type: input
+    id: traits
+    attributes:
+      label: Three defining traits
+      description: Separate the three traits with commas.
+      placeholder: Shy, curious, playful
     validations:
       required: true
 
   - type: textarea
+    id: personality
+    attributes:
+      label: Personality, design, and motion
+      description: Optional. What little habit or movement makes your pet recognisable?
+      placeholder: Pip hides behind a leaf, then peeks out to see if you noticed.
+
+  - type: markdown
+    attributes:
+      value: |
+        ### Your request
+
+  - type: dropdown
+    id: help
+    attributes:
+      label: What do you need?
+      options:
+        - Help planning the pet
+        - Help with the v2 sprite sheet
+        - Feedback on artwork or a partial package
+        - Catalogue review of a finished package
+        - A Taplin Special Guest request for a listed pet
+    validations:
+      required: true
+
+  - type: textarea
+    id: special-guest
+    attributes:
+      label: Taplin Special Guest request
+      description: |
+        Optional. Suggest an occasion or tell us what happens when someone answers the door.
+        Taplin chooses guests separately. A catalogue listing doesn’t guarantee a visit or a date.
+      placeholder: Please consider Pip as a Taplin Special Guest for Halloween. When the door opens, a tiny hedgehog peeks out of a pumpkin and waves.
+
+  - type: markdown
+    attributes:
+      value: |
+        ### Package details (optional)
+        Skip these if you’re sharing an idea.
+
+  - type: input
+    id: pet-id
+    attributes:
+      label: Pet ID
+      description: Use the existing ID or suggest one using lowercase letters, numbers and hyphens.
+      placeholder: pip
+
+  - type: textarea
     id: validation
     attributes:
-      label: Validation already completed
-      description: Optional. List dimensions, alpha checks, animation review, checksums, or other evidence you already have.
+      label: Checks already completed
+      description: Share any preview checks, sprite sheet dimensions or SHA-256 checksums you have.
+
+  - type: markdown
+    attributes:
+      value: "### Before you submit"
 
   - type: checkboxes
     id: rights

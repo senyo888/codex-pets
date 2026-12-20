@@ -1,0 +1,29 @@
+
+    .lake {
+      color-scheme:var(--taplin-scheme,light dark);
+      position:absolute; inset:1px; container-type:size; pointer-events:none;
+      overflow:hidden; border-radius:calc(var(--ha-card-border-radius,22px) - 1px);
+      background:linear-gradient(#62b9ec,#ffe4ae 52%,#70cbbc 64%,#37684f);
+      --sky:light-dark(#358fdc,#090e34); --haze:light-dark(#a8e2fc,#394280);
+      --dawn:light-dark(#fff0ba,#d093ac); --shine:light-dark(#fff9ce,#cdefff);
+      --mist:light-dark(#fff7de,#dbc4ff); --snow:light-dark(#fffefa,#d4dafa);
+      --ice:light-dark(#a1c9ed,#7785cb); --shadow:light-dark(#678ac3,#3b4278);
+      --rock:light-dark(#96b8df,#575993); --far:light-dark(#77a1bf,#313d75);
+      --mid:light-dark(#447b94,#182d55); --deep:light-dark(#245b70,#0f2248);
+      --lake:light-dark(#6dc7db,#485795); --water:light-dark(#2a969f,#1b386f);
+      --wood:light-dark(#257769,#173c53); --fir:light-dark(#124c4b,#0c1e3f);
+      --needles:light-dark(#56a471,#30647a); --grass:light-dark(#bada66,#446b83);
+      --hill:light-dark(#65b562,#264d64); --near:light-dark(#2a7e5b,#16364e);
+      --leaf:light-dark(#91c64b,#32726f); --pine:light-dark(#103e41,#071735);
+      --gold:light-dark(#ffe7a2,#e7a16c); --trail:light-dark(#d99e62,#445379);
+      --night:light-dark(transparent,white); --cloud:light-dark(#ffffffde,#efcaff35);
+    }
+    .lake svg { display:block; position:absolute; inset:0; height:100%; width:100% }
+    .lake .edge { width:clamp(174cqh,100%,234cqh) }
+    .lake .east { left:auto }
+    .lake .orb { position:absolute; height:13%; aspect-ratio:1; left:67%; top:22%; translate:-50% -50%;
+      border-radius:50%; background:radial-gradient(circle at 55% 36%,white 28%,var(--shine) 77%);
+      box-shadow:0 0 4px #fffb,0 0 12px 4px #fff6d78a,0 0 38px 20px #ffe7bf55 }
+    [data-clear] > .lake { display:none }
+    @supports not (color:light-dark(white,black)) { .lake svg, .lake .orb { display:none } }
+    @media (forced-colors:active) { .lake { display:none } }

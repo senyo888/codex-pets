@@ -1,0 +1,437 @@
+/* Scoped to the static pet installers. Load after the catalogue stylesheet. */
+.cp-install {
+  --cp-line: rgba(148, 192, 216, .22);
+  --cp-ink: #f3fbff;
+  --cp-muted: #afc4d4;
+  --cp-mint: #85f1d2;
+  --cp-cyan: #78def4;
+  background: radial-gradient(ellipse at 50% 25%, #0b2136 0%, transparent 72%), #06111f;
+  color: var(--cp-ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  margin: 0;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+.cp-install .shell {
+  width: min(1200px, calc(100% - 96px));
+  margin-inline: auto;
+}
+.cp-install .site-header,
+.cp-install .site-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.cp-install .site-header {
+  min-height: 76px;
+  padding: 0;
+  border-bottom: 1px solid var(--cp-line);
+}
+.cp-install .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 1.12rem;
+  font-weight: 790;
+  letter-spacing: -.04em;
+  color: var(--cp-ink);
+  text-decoration: none;
+}
+.cp-install .brand img { width: 42px; height: 42px; }
+.cp-install .cp-nav { display: flex; align-items: center; gap: clamp(16px, 3vw, 36px); }
+.cp-install .cp-nav a,
+.cp-install .site-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #d6e7f4;
+  font-size: .875rem;
+  font-weight: 600;
+  text-decoration: none;
+  min-height: 44px;
+}
+.cp-install .cp-nav svg { color: var(--cp-cyan); }
+.cp-install .site-header .cp-nav .text-link { font-size: .875rem; }
+.cp-install .cp-nav .text-link::after { content: "↗"; color: var(--cp-cyan); font-size: 1.12em; }
+.cp-install .cp-nav a:hover,
+.cp-install .site-footer a:hover { color: var(--cp-mint); }
+.cp-install :where(a,summary):focus-visible {
+  outline: 3px solid var(--cp-cyan);
+  outline-offset: 4px;
+}
+.cp-install .installer {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding-block: clamp(36px, 6vh, 78px);
+}
+.cp-install .installer-card {
+  width: min(1056px, 100%);
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, .79fr) minmax(0, 1fr);
+  gap: 30px clamp(24px, 4vw, 56px);
+  padding: clamp(24px, 3vw, 40px);
+  border: 1px solid rgba(137,202,227,.26);
+  border-radius: 28px;
+  background: linear-gradient(135deg,#0e2439,#0a1c30 72%,#0a1c2d);
+  box-shadow: 0 28px 68px rgba(0,0,0,.25), inset 0 1px rgba(255,255,255,.035);
+  align-items: center;
+}
+.cp-install .cp-preview {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+  align-self: stretch;
+}
+.cp-install .cp-motion {
+  grid-row: 2;
+  justify-self: center;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 8px;
+  cursor: pointer;
+  font-size: .85rem;
+  font-weight: 600;
+  color: #c4dbe9;
+}
+.cp-install .cp-motion input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--cp-mint);
+}
+.cp-install .cp-motion input:focus-visible {
+  outline: 3px solid var(--cp-cyan);
+  outline-offset: 3px;
+}
+.cp-install .cp-motion:hover { color: var(--cp-mint); }
+.cp-install .installer-visual {
+  --tone: var(--accent-rgb, 100, 230, 245);
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 318px;
+  overflow: hidden;
+  padding: 0;
+  border-radius: 20px;
+  border: 1px solid rgba(var(--tone),.22);
+  background:
+    radial-gradient(ellipse at 50% 50%,rgba(var(--tone),.23),transparent 67%),
+    radial-gradient(ellipse at 35% 10%,rgba(var(--tone),.08),transparent 65%),
+    #07182c;
+}
+.cp-install .installer-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: radial-gradient(circle,rgba(var(--tone),.28) .8px, transparent 1px) center/18px 18px;
+  mask-image: radial-gradient(ellipse at center, transparent 40%,black);
+}
+.cp-install .cp-orbit {
+  z-index: -1;
+  width: 81%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  position: absolute;
+  border: 1px solid rgba(var(--tone),.18);
+  outline: 1px solid rgba(var(--tone),.08);
+  outline-offset: 24px;
+  transform: rotate(32deg);
+}
+.cp-install .cp-orbit::before,
+.cp-install .cp-orbit::after {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent, var(--cp-cyan));
+  box-shadow: 0 0 14px rgba(var(--tone),.72);
+}
+.cp-install .cp-orbit::before { top: -4px; left: 50%; }
+.cp-install .cp-orbit::after { bottom: -3px; left: 50%; width: 5px; height: 5px; }
+.cp-install .installer-visual picture { display: contents; }
+.cp-install .installer-visual img {
+  display: block;
+  width: min(78%, 300px);
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 14px 20px rgba(0,0,0,.28));
+}
+.cp-install .installer-visual .cp-still { display: none; }
+.cp-install .cp-motion:has(:checked) + .installer-visual picture { display: none; }
+.cp-install .cp-motion:has(:checked) + .installer-visual .cp-still { display: block; }
+@supports not selector(:has(:checked)) {
+  .cp-install .cp-motion, .cp-install .installer-visual picture { display: none; }
+  .cp-install .installer-visual .cp-still { display: block; }
+}
+.cp-install .installer-copy { min-width: 0; }
+.cp-install .installer-copy .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent, var(--cp-cyan));
+  font-size: .74rem;
+  text-transform: uppercase;
+  font-weight: 750;
+  letter-spacing: .14em;
+  line-height: 1.5;
+  margin: 0;
+}
+.cp-install .installer-copy .eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 2px;
+  background: currentColor;
+}
+.cp-install .installer-copy h1 {
+  margin: 12px 0 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 820;
+  letter-spacing: -.042em;
+  line-height: 1.03;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.cp-install .installer-copy > p:not(.eyebrow,.install-note) {
+  font-size: 1.045rem;
+  color: #bfd4e3;
+  text-wrap: pretty;
+  line-height: 1.55;
+  margin: 16px 0 0;
+}
+.cp-install .cp-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.cp-install .cp-choices a {
+  min-height: 50px;
+  display: inline-flex;
+  padding: 11px 16px;
+  border-radius: 12px;
+  gap: 9px;
+  font-family: inherit;
+  font-size: .91rem;
+  font-weight: 710;
+  line-height: 1.3;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+}
+.cp-install .cp-choices svg { flex: none; }
+.cp-install .cp-choices .button-wide {
+  width: auto;
+  flex: 1.3 1 auto;
+  margin: 0;
+  border: 1px solid transparent;
+  color: #031922;
+  background: linear-gradient(110deg,var(--cp-cyan),var(--cp-mint));
+}
+.cp-install .cp-taplin {
+  flex: 1 1 auto;
+  color: var(--cp-mint);
+  border: 1px solid rgba(133,241,210,.48);
+  background: rgba(90,228,204,.055);
+}
+.cp-install .cp-choices .button-wide:hover { filter: brightness(1.09); transform: none; }
+.cp-install .cp-taplin:hover { background: rgba(90,228,204,.13); }
+.cp-install .install-note,
+.cp-install .cp-files p {
+  color: var(--cp-muted);
+  font-size: .885rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+  margin: 14px 0 0;
+}
+.cp-install strong { color: #d8eef7; font-weight: 660; }
+.cp-install .install-note a,
+.cp-install .fallback a { color: var(--cp-cyan); }
+.cp-install .fallback {
+  padding: 0;
+  margin: 6px 0 0;
+  border: 0;
+  font-size: .9rem;
+  color: var(--cp-muted);
+}
+.cp-install summary {
+  min-height: 44px;
+  width: fit-content;
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 650;
+  line-height: 1.35;
+  color: #d1e5f2;
+}
+.cp-install summary::marker { color: var(--cp-cyan); }
+.cp-install summary:hover { color: var(--cp-cyan); }
+.cp-install .fallback ol { margin: 0 0 8px; line-height: 1.55; padding-left: 20px; }
+.cp-install .fallback li + li { margin-top: 6px; }
+.cp-install .cp-files {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px 28px;
+  margin: 0;
+  padding-top: 26px;
+  border-top: 1px solid var(--cp-line);
+  scroll-margin-block: 32px;
+}
+.cp-install .cp-files:target,
+.cp-install .cp-files:focus-visible {
+  outline: 2px solid var(--cp-mint);
+  outline-offset: 9px;
+  border-radius: 8px;
+}
+.cp-install .cp-files-copy { flex: 1 1 310px; }
+.cp-install .cp-files h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 1.045rem;
+  line-height: 1.4;
+  letter-spacing: -.02em;
+  font-weight: 720;
+}
+.cp-install .cp-files h2 svg { color: var(--cp-cyan); flex-shrink: 0; }
+.cp-install .cp-files p { margin: 5px 0 0; }
+.cp-install .package-links { display: flex; gap: 12px; flex-wrap: wrap; }
+.cp-install .package-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1 1 auto;
+  color: #e6f5fb;
+  padding: 12px 14px;
+  text-align: center;
+  text-decoration: none;
+  font-size: .845rem;
+  font-weight: 640;
+  min-height: 46px;
+  border: 1px solid rgba(152,199,221,.3);
+  background: rgba(146,203,224,.045);
+  border-radius: 11px;
+}
+.cp-install .package-links a::before {
+  display: inline-block;
+  content: "";
+  background: currentColor;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  clip-path: polygon(44% 6%,56% 6%,56% 52%,77% 31%,86% 40%,50% 76%,14% 40%,23% 31%,44% 52%,44% 6%,44% 6%,6% 6%,6% 94%,94% 94%,94% 82%,6% 82%,6% 6%);
+  color: var(--cp-cyan);
+}
+.cp-install .package-links a:hover { color: var(--cp-mint); border-color: currentColor; }
+.cp-install .site-footer {
+  border-top: 1px solid var(--cp-line);
+  color: #9ab4c7;
+  line-height: 1.45;
+  font-size: .8rem;
+  padding-block: 15px 22px;
+}
+.cp-install .site-footer p { margin: 0; text-wrap: pretty; }
+.cp-install .site-footer a { font-size: .82rem; }
+.cp-install .site-footer a::before { content: "←"; color: var(--cp-cyan); }
+@media(max-width: 1050px) {
+  .cp-install .shell { width: calc(100% - 48px); }
+  .cp-install .installer-card { grid-template-columns: minmax(0, .66fr) minmax(0, 1fr); gap: 22px 26px; padding: 25px; }
+  .cp-install .cp-choices { gap: 9px; margin-top: 18px; }
+  .cp-install .cp-choices a { min-height: 46px; font-size: .86rem; padding-inline: 12px; }
+  .cp-install .installer-visual { min-height: 250px; }
+  .cp-install .cp-files { padding-top: 20px; gap: 14px 22px; }
+  .cp-install .package-links { flex: 1 1 auto; }
+  .cp-install .installer-copy > p:not(.eyebrow,.install-note) { font-size: .98rem; margin-top: 12px; }
+}
+@media(max-width: 760px) {
+  .cp-install .shell { width: min(100% - 28px, 560px); }
+  .cp-install .site-header { min-height: 62px; gap: 8px; }
+  .cp-install .brand { font-size: .99rem; gap: 5px; }
+  .cp-install .brand img { width: 34px; height: 34px; }
+  .cp-install .cp-nav { gap: 14px; }
+  .cp-install .site-header .cp-nav .text-link, .cp-install .cp-nav a { font-size: .79rem; }
+  .cp-install .cp-nav svg, .cp-install .cp-nav .text-link::after { display: none; }
+  .cp-install .installer { padding-block: 14px; }
+  .cp-install .installer-card {
+    padding: 18px;
+    display: grid;
+    gap: 0 14px;
+    grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+    grid-template-areas:
+      "art eyebrow"
+      "art title"
+      "art motion"
+      "intro intro"
+      "choices choices"
+      "note note"
+      "review review"
+      "help help"
+      "files files";
+    border-radius: 21px;
+  }
+  .cp-install .installer-copy, .cp-install .cp-preview { display: contents; }
+  .cp-install .cp-motion { grid-area: motion; justify-self: start; font-size: .82rem; }
+  .cp-install .cp-motion input { width: 16px; height: 16px; }
+  .cp-install .installer-visual { grid-area: art; width: 100%; min-height: 0; align-self: center; aspect-ratio: 1; border-radius: 16px; }
+  .cp-install .installer-visual img { width: 89%; }
+  .cp-install .cp-orbit { outline-offset: 8px; }
+  .cp-install .installer-copy .eyebrow { grid-area: eyebrow; align-self: end; font-size: .64rem; letter-spacing: .11em; gap: 0; }
+  .cp-install .installer-copy .eyebrow::before { display: none; }
+  .cp-install .cp-title { grid-area: title; align-self: start; }
+  .cp-install .installer-copy h1 { margin-top: 5px; font-size: clamp(1.8rem,8.25vw,2.65rem); }
+  .cp-install .installer-copy > p:not(.eyebrow,.install-note) { grid-area: intro; margin-top: 12px; line-height: 1.45; }
+  .cp-install .cp-choices { grid-area: choices; margin-top: 16px; gap: 9px; }
+  .cp-install .cp-choices a { flex: 1 1 100%; min-height: 45px; font-size: .91rem; }
+  .cp-install .cp-context { grid-area: note; }
+  .cp-install .install-note { font-size: .855rem; margin-top: 12px; }
+  .cp-install .install-note + .install-note { grid-area: review; }
+  .cp-install .fallback { grid-area: help; margin-top: 3px; }
+  .cp-install .cp-files { grid-area: files; padding-top: 16px; margin-top: 5px; gap: 13px; }
+  .cp-install .cp-files p { font-size: .855rem; line-height: 1.45; }
+  .cp-install .package-links { gap: 9px; }
+  .cp-install .package-links a { min-height: 44px; font-size: .85rem; flex: 1 1 100%; }
+  .cp-install .site-footer { flex-direction: column; align-items: start; padding-block: 3px 12px; gap: 0; }
+}
+@media(max-width: 359px) {
+  .cp-install .brand { gap: 2px; font-size: .9rem; }
+  .cp-install .cp-nav { gap: 9px; }
+  .cp-install .site-header .cp-nav .text-link, .cp-install .cp-nav a { font-size: .72rem; }
+  .cp-install .installer-card { padding: 15px; column-gap: 12px; }
+  .cp-install .installer-copy h1 { font-size: 1.63rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cp-install .cp-motion { display: none; }
+  .cp-install *, .cp-install *::before, .cp-install *::after { transition: none; animation: none; }
+}
+
+.cp-install .cp-bio {font-size:.92rem;color:var(--cp-muted);border-top:1px solid var(--cp-line)}
+.cp-install .cp-bio summary {color:var(--cp-mint)}
+.cp-install .cp-bio h2 {font-size:1rem;font-weight:680;color:var(--cp-ink);margin:.2em 0}
+.cp-install .cp-bio p {font-size:.94rem;line-height:1.55;margin:.4em 0 1em;color:var(--cp-muted)}
+.cp-more {grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:4px 14px;flex-wrap:wrap;min-width:0}
+.cp-more a {color:var(--cp-cyan);text-decoration:none;font-weight:600;font-size:.88rem;display:inline-flex;align-items:center;min-height:44px}
+.cp-more a:hover {text-decoration:underline}
+@media(min-width:761px){.cp-more{margin-top:-18px;margin-bottom:-12px}}
+@media(max-width:760px){
+ .cp-install .installer-card {grid-template-areas:"art eyebrow" "art title" "art motion" "intro intro" "choices choices" "note note" "review review" "help help" "bio bio" "files files" "more more"}
+ .cp-bio{grid-area:bio}.cp-more{grid-area:more;margin-block:8px -8px}
+ .cp-more a{font-size:.8rem}
+}
