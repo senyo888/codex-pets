@@ -13,6 +13,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
+import site_discovery
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_ROOT = ROOT / "site"
@@ -665,11 +667,8 @@ def validate_installer(
     readme_url = f"https://github.com/senyo888/codex-pets/blob/main/pets/{pet_id}/README.md"
     required_snippets = (
         f'<source media="(prefers-reduced-motion: reduce)" srcset="../../assets/{pet_id}-preview.png?v={still_token(pet_id)}">',
-        (
-            f'<meta name="description" content="Install {name}, a custom animated '
-            f'v{pet["spriteVersionNumber"]} pet for the Codex desktop app.">'
-        ),
-        f"<title>Install {name} · Codex Pets</title>",
+        f'<link rel="canonical" href="{pet["installPage"]}">',
+        f'<meta property="og:url" content="{pet["installPage"]}">',
         f'data-pet-id="{pet_id}"',
         f'href="{readme_url}">Read README</a>',
         f'src="../../assets/{pet_id}-preview.gif?v={site_token}" alt="{pet["presentation"]["previewAlt"]}"',
@@ -847,6 +846,7 @@ def main() -> int:
     for pet in typed_pets:
         validate_installer(pet, site_tokens[str(pet["id"])], errors)
 
+    site_discovery.validate(SITE_ROOT, typed_pets, errors)
     html_checked = validate_html_references(errors)
     markdown_checked = validate_markdown_references(errors)
     if args.base_ref:

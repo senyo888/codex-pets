@@ -3,53 +3,145 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Install Aetherbite, a custom animated v2 pet for the Codex desktop app.">
+<title>Aetherbite – Crystal-winged tinkerer for Codex | Codex Pets</title>
+<meta name="description" content="Aetherbite is a tiny mechanical inventor with bright optics and crystalline wings. Watch the wings shift as it hovers.">
+<link rel="canonical" href="https://senyo888.github.io/codex-pets/install/aetherbite/">
+<meta property="og:site_name" content="Codex Pets">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://senyo888.github.io/codex-pets/install/aetherbite/">
+<meta property="og:title" content="Aetherbite – Crystal-winged tinkerer for Codex | Codex Pets">
+<meta property="og:description" content="Aetherbite is a tiny mechanical inventor with bright optics and crystalline wings. Watch the wings shift as it hovers.">
+<meta property="og:image" content="https://senyo888.github.io/codex-pets/assets/share/aetherbite.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aetherbite · Crystal-winged tinkerer from Codex Pets">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aetherbite – Crystal-winged tinkerer for Codex | Codex Pets">
+<meta name="twitter:description" content="Aetherbite is a tiny mechanical inventor with bright optics and crystalline wings. Watch the wings shift as it hovers.">
+<meta name="twitter:image" content="https://senyo888.github.io/codex-pets/assets/share/aetherbite.png">
+<meta name="twitter:image:alt" content="Aetherbite · Crystal-winged tinkerer from Codex Pets">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://senyo888.github.io/codex-pets/#site",
+      "name": "Codex Pets",
+      "url": "https://senyo888.github.io/codex-pets/"
+    },
+    {
+      "@type": "ItemPage",
+      "@id": "https://senyo888.github.io/codex-pets/install/aetherbite/#page",
+      "name": "Aetherbite – Crystal-winged tinkerer for Codex | Codex Pets",
+      "url": "https://senyo888.github.io/codex-pets/install/aetherbite/",
+      "description": "Aetherbite is a tiny mechanical inventor with bright optics and crystalline wings. Watch the wings shift as it hovers.",
+      "inLanguage": "en-GB",
+      "image": "https://senyo888.github.io/codex-pets/assets/share/aetherbite.png",
+      "isPartOf": {
+        "@id": "https://senyo888.github.io/codex-pets/#site"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codex Pets",
+            "item": "https://senyo888.github.io/codex-pets/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Aetherbite",
+            "item": "https://senyo888.github.io/codex-pets/install/aetherbite/"
+          }
+        ]
+      },
+      "mainEntity": {
+        "@type": "CreativeWork",
+        "name": "Aetherbite",
+        "description": "Aetherbite has usually thought of a second experiment before the first one is finished. A flash of those crystal wings means another idea is on the way.",
+        "url": "https://senyo888.github.io/codex-pets/install/aetherbite/",
+        "image": "https://senyo888.github.io/codex-pets/assets/aetherbite-preview.png",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creditText": "Senyo"
+      }
+    }
+  ]
+}
+</script>
     <meta name="theme-color" content="#06111f">
-    <title>Install Aetherbite · Codex Pets</title>
     <link rel="icon" type="image/png" href="../../assets/brand/codex-pets-logo.png">
     <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../shared.css">
   </head>
-  <body class="installer-page aetherbite-theme" data-pet-id="aetherbite">
+  <body class="cp-install installer-page aetherbite-theme" data-pet-id="aetherbite">
     <header class="site-header shell">
       <a class="brand" href="../../" aria-label="Codex Pets home">
         <img src="../../assets/brand/codex-pets-logo.png" alt="" width="32" height="32">
         <span>Codex Pets</span>
       </a>
-      <a class="text-link" href="https://github.com/senyo888/codex-pets/blob/main/pets/aetherbite/README.md">Read README</a>
+      <nav class="cp-nav" aria-label="Pet navigation">
+        <a href="../../#catalogue"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> Catalogue</a>
+        <a class="text-link" href="https://github.com/senyo888/codex-pets/blob/main/pets/aetherbite/README.md">Read README</a>
+      </nav>
     </header>
 
     <main class="installer shell">
-      <section class="installer-card">
-        <div class="installer-visual">
-          <picture>
-            <source media="(prefers-reduced-motion: reduce)" srcset="../../assets/aetherbite-preview.png?v=4583419284ec">
-            <img src="../../assets/aetherbite-preview.gif?v=a3774afdaa8a" alt="Aetherbite's cinematic idle animation" width="192" height="208">
-          </picture>
+      <section class="installer-card" aria-labelledby="pet-title">
+        <div class="cp-preview">
+          <label class="cp-motion"><input type="checkbox" id="still-preview" aria-controls="pet-preview"> Still preview</label>
+          <div class="installer-visual" id="pet-preview">
+            <div class="cp-orbit" aria-hidden="true"></div>
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="../../assets/aetherbite-preview.png?v=4583419284ec">
+              <img src="../../assets/aetherbite-preview.gif?v=a3774afdaa8a" alt="Aetherbite's cinematic idle animation" width="192" height="208">
+            </picture>
+            <img class="cp-still" src="../../assets/aetherbite-preview.png?v=4583419284ec" alt="Aetherbite's cinematic idle animation" width="192" height="208">
+          </div>
         </div>
         <div class="installer-copy">
           <p class="eyebrow">Pet 005 · sprite v2</p>
-          <h1>Wake Aetherbite?</h1>
+          <div class="cp-title" id="pet-title"><h1>Wake Aetherbite?</h1></div>
           <p>Aetherbite is Humidity Intelligence's bio-digital systems tinkerer, shaped through cinematic dimensional spritework with crystalline wings, layered articulated armour, and expressive motion.</p>
-          <a class="button button-wide" id="install-aetherbite" href="codex://pets/install?name=Aetherbite&amp;imageUrl=https%3A%2F%2Fraw.githubusercontent.com%2Fsenyo888%2Fcodex-pets%2Fmain%2Fpets%2Faetherbite%2Fspritesheet.webp&amp;description=Aetherbite%20is%20Humidity%20Intelligence%27s%20bio-digital%20systems%20tinkerer%2C%20shaped%20through%20cinematic%20dimensional%20spritework%20with%20crystalline%20wings%2C%20layered%20articulated%20armour%2C%20and%20expressive%20motion.&amp;spriteVersionNumber=2">Open Aetherbite in Codex</a>
-          <p class="install-note">Your browser may ask for permission to open the desktop app. If the handoff is unavailable, use the package links below.</p>
+          <div class="cp-choices">
+            <a class="button button-wide" id="install-aetherbite" href="codex://pets/install?name=Aetherbite&amp;imageUrl=https%3A%2F%2Fraw.githubusercontent.com%2Fsenyo888%2Fcodex-pets%2Fmain%2Fpets%2Faetherbite%2Fspritesheet.webp&amp;description=Aetherbite%20is%20Humidity%20Intelligence%27s%20bio-digital%20systems%20tinkerer%2C%20shaped%20through%20cinematic%20dimensional%20spritework%20with%20crystalline%20wings%2C%20layered%20articulated%20armour%2C%20and%20expressive%20motion.&amp;spriteVersionNumber=2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M2.5 4h19v13h-19zM12 17v3m-4 0h8"/></svg><span>Open Aetherbite in Codex</span></a>
+            <a class="cp-taplin" href="../../taplin/#pet-aetherbite" aria-describedby="taplin-note">Use with Taplin <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          </div>
+          <p class="install-note cp-context" id="taplin-note">Taplin is a Home Assistant dashboard companion. This link opens a guide. For desktop pets, choose <strong>Open in Codex</strong>. You don’t need Taplin.</p>
           <details class="fallback">
             <summary>Installer did not open?</summary>
             <ol>
-              <li>Make sure the desktop app is installed and running.</li>
-              <li>Try the button again and allow your browser to open the app.</li>
-              <li>If needed, use the manual package links below.</li>
+              <li>Make sure the Codex desktop app is installed and running.</li>
+              <li>Try again and allow your browser to open the app if it asks.</li>
+              <li>For a manual install, <a href="#files">save both files below</a>.</li>
             </ol>
+          </details>
+          <details class="cp-bio">
+            <summary>Meet your pet</summary>
+            <h2>Aetherbite · Crystal-winged tinkerer</h2>
+            <p>Aetherbite has usually thought of a second experiment before the first one is finished. A flash of those crystal wings means another idea is on the way.</p>
+          </details>
+        </div>
+        <section class="cp-files" id="files" aria-labelledby="files-heading" tabindex="-1">
+          <div class="cp-files-copy">
+            <h2 id="files-heading"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M2 6a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zM2 10h20"/></svg> Manual download</h2>
+            <p>Keep both files together. If you already use Taplin, choose <strong>More pets → Local files</strong> and select both.</p>
+          </div>
             <div class="package-links">
               <a href="https://raw.githubusercontent.com/senyo888/codex-pets/main/pets/aetherbite/pet.json">Download pet.json</a>
               <a href="https://raw.githubusercontent.com/senyo888/codex-pets/main/pets/aetherbite/spritesheet.webp">Download spritesheet.webp</a>
             </div>
-          </details>
-        </div>
+        </section>
+        <div class="cp-more"><a href="../../guides/install/#manual">Manual installation guide</a><a href="../aethercore/">Meet AetherCore →</a></div>
       </section>
     </main>
 
     <footer class="site-footer shell">
-      <p><a href="../../">Back to the collection</a></p>
+      <p><a href="../../#catalogue">Back to the collection</a></p>
       <p>Independent community project · validated 1536 × 2288 transparent WebP</p>
     </footer>
   </body>

@@ -4,28 +4,31 @@ Thanks for helping the collection grow. A pet should be delightful in the app an
 
 ## Add Your Pet
 
-Have a companion you would like to share? Choose the route that matches what you
-have today. You do not need a finished sprite atlas to ask for guidance.
+Use [Add Your Pet](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
+to open a public GitHub issue. An idea is enough to get started. If you already
+have an issue for your pet, reply there with updates or requests.
 
-### Need a hand? Start a guided submission
+1. Give your pet a name and describe it in one sentence. Tell us what you have
+   so far and what help you need.
+2. Under **Artwork or package**, attach files, paste a public link or explain
+   what still needs making. If your package is ready, link the exact version
+   you’d like reviewed. Add any checksums or preview checks you have.
+3. Tell us who to credit, list any other sources and confirm the rights and
+   publication statements. Only share material you can contribute under CC BY 4.0.
 
-Use the [Add Your Pet form](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
-if you have an idea, artwork, an atlas in progress, or a partial package. Tell us
-what you have and where you need help. A maintainer will check the proposed pet ID
-and licensing information, then give you a concrete list of next steps.
+**Interested in a Taplin guest spot?** Use the optional **Taplin Special Guest
+request** field or comment on your existing issue. [See the guide and example](https://senyo888.github.io/codex-pets/taplin/#special-guest).
+Taplin chooses guests separately from catalogue review.
 
-GitHub issues are public. Do not include tokens, private download links, local file
-paths, personal information, or artwork you cannot share publicly.
+Leave out tokens, private links, local paths and personal information.
+A maintainer will review the submission and follow up in the issue.
+Catalogue acceptance and publication depend on the package, licensing
+and validation checks below.
 
-Starting a submission begins a review; it does not approve or publish the pet. Every
-pet must still complete the package, licensing, and validation checks before joining
-the catalogue.
+## Maintainer workflow
 
-### Package ready? Open a pull request
-
-Use this route when the atlas, metadata, preview, QA evidence, and licensing
-confirmation are ready. If any of those pieces are missing, use the guided route so
-the gap is clear before you build the pull request.
+The following steps cover repository changes after intake. Creators can
+submit a pet and respond to feedback entirely through the issue.
 
 1. Fork the repository, clone your fork, and create one branch for one pet:
 
@@ -59,7 +62,7 @@ the gap is clear before you build the pull request.
    deploys approved `site/` files after merge; it does not create or autonomously update
    catalogue content.
 
-4. Run the contributor checks that exist in this repository:
+4. Run the repository checks:
 
    ```bash
    python3 scripts/render_idle_preview.py \
@@ -91,9 +94,6 @@ the gap is clear before you build the pull request.
 
 5. Push your branch and open a pull request. The repository pull request template
    contains the final package and review checklist.
-
-Not sure which route fits? Start with the guided submission. It is better to identify
-a missing requirement early than to reverse-engineer a published package.
 
 ## Required package
 
@@ -245,6 +245,7 @@ Do not submit an unreviewed generated atlas, a flattened image without transpare
 - [ ] `catalog.json` contains the assigned number and canonical presentation fields
 - [ ] Root README count, previews, names, collection row, installer row, and checksum row agree
 - [ ] Preview cache tokens match the exact referenced preview bytes
+- [ ] Maintainers checked the [sharing card and page metadata](docs/CATALOG_CONTRACT.md#search-and-shared-links) and ran `python3 scripts/site_discovery.py --write-sitemap` for changed routes
 - [ ] Website card and installer content were manually initiated and approved by a maintainer
 - [ ] Atlas dimensions and alpha channel validated
 - [ ] Standard animations visually reviewed

@@ -167,7 +167,7 @@
       "catalogueNumber": "010",
       "publicationState": "published",
       "id": "floaty",
-      "displayName": "Floaty",
+      "displayName": "Bubble",
       "description": "A tiny sky-blue house spirit with a windswept crest, a golden glint and a chat-bubble tail drifts along beside you.",
       "spriteVersionNumber": 2,
       "spritesheetPath": "pets/floaty/spritesheet.webp",
@@ -176,9 +176,9 @@
       "sha256": "2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28",
       "presentation": {
         "shortRole": "House spirit",
-        "summary": "Floaty glides beside you, following each turn with a flick of the crest and a sweep of the tail.",
+        "summary": "Bubble glides beside you, following each turn with a flick of the crest and a sweep of the tail.",
         "traits": ["Calm", "Curious", "Companionable"],
-        "previewAlt": "Floaty bobbing in the air and blinking with a smile"
+        "previewAlt": "Bubble bobbing in the air and blinking with a smile"
       }
     },
     {

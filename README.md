@@ -4,9 +4,9 @@
 
 # Codex Pets
 
-**Small companions. Serious sprites.**
+**Small companions. Big personalities.**
 
-An independent community catalogue of custom animated pets for the Codex desktop app, with guided installer pages and validation evidence you can review.
+Preview free animated pets for the Codex desktop app. Choose a companion, explore their personality or create a pet of your own.
 
 ![Pets](https://img.shields.io/badge/pets-12-67e8f9?style=flat-square)
 ![Sprite format](https://img.shields.io/badge/sprite%20format-v2-a78bfa?style=flat-square)
@@ -22,20 +22,22 @@ An independent community catalogue of custom animated pets for the Codex desktop
 <a href="pets/scarlet/README.md"><img src="pets/scarlet/preview.gif?v=f88c094046c2" alt="Scarlet's calm idle animation" width="150"></a>
 <a href="pets/aureo/README.md"><img src="pets/aureo/preview.gif?v=f2f2b04af2dd" alt="Áureo's golden dragon idle animation" width="150"></a>
 <a href="pets/sprout/README.md"><img src="pets/sprout/preview.gif?v=6b5524a81150" alt="Sprout's mint-green leaves lifting in a gentle idle hover" width="150"></a>
-<a href="pets/floaty/README.md"><img src="pets/floaty/preview.gif?v=a550b4270ff9" alt="Floaty bobbing in the air and blinking with a smile" width="150"></a>
+<a href="pets/floaty/README.md"><img src="pets/floaty/preview.gif?v=a550b4270ff9" alt="Bubble bobbing in the air and blinking with a smile" width="150"></a>
 <a href="pets/ember/README.md"><img src="pets/ember/preview.gif?v=1d9468cc3577" alt="Ember, a smiling orange fox with a teal scarf and a white-tipped tail" width="150"></a>
 <a href="pets/pocket-santa/README.md"><img src="pets/pocket-santa/preview.gif?v=1cb8159ac23c" alt="Pocket Santa looking from side to side with a green parcel peeking out of his burgundy sack" width="150"></a>
 
-## [Bella](pets/bella/README.md) · [AetherWing](pets/aetherwing/README.md) · [AetherCore](pets/aethercore/README.md) · [AetherMite](pets/aethermite/README.md) · [Aetherbite](pets/aetherbite/README.md) · [Calian](pets/calian/README.md) · [Scarlet](pets/scarlet/README.md) · [Áureo](pets/aureo/README.md) · [Sprout](pets/sprout/README.md) · [Floaty](pets/floaty/README.md) · [Ember](pets/ember/README.md) · [Pocket Santa](pets/pocket-santa/README.md)
+## [Bella](pets/bella/README.md) · [AetherWing](pets/aetherwing/README.md) · [AetherCore](pets/aethercore/README.md) · [AetherMite](pets/aethermite/README.md) · [Aetherbite](pets/aetherbite/README.md) · [Calian](pets/calian/README.md) · [Scarlet](pets/scarlet/README.md) · [Áureo](pets/aureo/README.md) · [Sprout](pets/sprout/README.md) · [Bubble](pets/floaty/README.md) · [Ember](pets/ember/README.md) · [Pocket Santa](pets/pocket-santa/README.md)
 
 *12 distinct companions, each shipped as a transparent and inspectable v2 package.*
 
-[**Browse the catalogue**](https://senyo888.github.io/codex-pets/) · [**Add your pet**](CONTRIBUTING.md#add-your-pet)
+[**Browse the catalogue**](https://senyo888.github.io/codex-pets/) · [**Home Assistant with Taplin**](#bring-codex-pets-to-home-assistant-with-taplin) · [**Add Your Pet**](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
 
 </div>
 
 > [!IMPORTANT]
 > This is an independent community project. It is not affiliated with or endorsed by OpenAI.
+
+[Install a desktop pet](https://senyo888.github.io/codex-pets/guides/install/) · [Create a custom pet](https://senyo888.github.io/codex-pets/guides/create/) · [Understand the v2 sprite sheet](https://senyo888.github.io/codex-pets/guides/sprite-sheet/)
 
 ## The collection
 
@@ -50,7 +52,7 @@ An independent community catalogue of custom animated pets for the Codex desktop
 | 007 | [**Scarlet**](pets/scarlet/README.md) | Scarlet pairs vigilant drift tracing with propulsive follow-through, carrying every correction to verified closure beside Calian. | Sprite v2 | Validated and ready |
 | 008 | [**Áureo**](pets/aureo/README.md) | A warm, attentive golden dragon with a dark leather harness, an amber chest gem, and a loyal, watchful personality. | Sprite v2 | Reviewed with limitations |
 | 009 | [**Sprout**](pets/sprout/README.md) | One leaf lifts before the other as Sprout tilts to say hello, then settles into a quiet hover. | Sprite v2 | Validated and ready |
-| 010 | [**Floaty**](pets/floaty/README.md) | Floaty glides beside you, following each turn with a flick of the crest and a sweep of the tail. | Sprite v2 | Validated and ready |
+| 010 | [**Bubble**](pets/floaty/README.md) | Bubble glides beside you, following each turn with a flick of the crest and a sweep of the tail. | Sprite v2 | Validated and ready |
 | 011 | [**Ember**](pets/ember/README.md) | Ember waves hello with one paw and jumps for joy with both eyes squeezed shut. | Sprite v2 | Validated and ready |
 | 012 | [**Pocket Santa**](pets/pocket-santa/README.md) | Ho ho ho! Santa’s on his way. I hope you’ve been very good today! | Sprite v2 | Validated and ready |
 
@@ -66,7 +68,7 @@ Calian and Scarlet form a sister act of unmatched diligence: Calian isolates dec
 
 ## Install a pet
 
-Each HTTPS installer page offers an **Open in Codex** handoff and direct package downloads. Your browser may ask for permission to open the desktop app; if the handoff is unavailable, the package links remain available. GitHub removes custom `codex://` links from rendered README files.
+Choose a pet below, then **Open in Codex**. Allow your browser to open the desktop app if it asks. If the app doesn’t open, try **Installer did not open?** or save both files under **Manual download**. You can check the creator’s notes and artwork credits in each pet’s README.
 
 | Pet | ID | Installer | README |
 | --- | --- | --- | --- |
@@ -79,7 +81,7 @@ Each HTTPS installer page offers an **Open in Codex** handoff and direct package
 | Scarlet | `scarlet` | [Open installer](https://senyo888.github.io/codex-pets/install/scarlet/) | [Read README](pets/scarlet/README.md) |
 | Áureo | `aureo` | [Open installer](https://senyo888.github.io/codex-pets/install/aureo/) | [Read README](pets/aureo/README.md) |
 | Sprout | `sprout` | [Open installer](https://senyo888.github.io/codex-pets/install/sprout/) | [Read README](pets/sprout/README.md) |
-| Floaty | `floaty` | [Open installer](https://senyo888.github.io/codex-pets/install/floaty/) | [Read README](pets/floaty/README.md) |
+| Bubble | `floaty` | [Open installer](https://senyo888.github.io/codex-pets/install/floaty/) | [Read README](pets/floaty/README.md) |
 | Ember | `ember` | [Open installer](https://senyo888.github.io/codex-pets/install/ember/) | [Read README](pets/ember/README.md) |
 | Pocket Santa | `pocket-santa` | [Open installer](https://senyo888.github.io/codex-pets/install/pocket-santa/) | [Read README](pets/pocket-santa/README.md) |
 
@@ -99,6 +101,40 @@ curl -fL "https://raw.githubusercontent.com/senyo888/codex-pets/main/pets/$PET_I
 ```
 
 Refresh **Settings → Pets** after copying the files.
+
+### Bring Codex Pets to Home Assistant with Taplin
+
+[Taplin](https://senyo888.github.io/codex-pets/taplin/) is a Home Assistant AI companion.
+[Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/#demo)
+with sample data. It never connects to your home.
+
+Taplin’s [source code](https://github.com/senyo888/taplin) and
+[illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
+are public. The [preview setup guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md#custom-marketplace-repository)
+explains how to try the release candidate through a custom Marketplace repository.
+There’s no stable release yet.
+
+**Already using Taplin?** Bubble, Sprout and Ember live on your dashboard.
+To invite a visiting friend, follow these steps.
+
+1. Tap the paw or the light on the Taplin card.
+2. Open **Pet and movement** → **More pets** → **Codex Pets**.
+3. Choose a friend, preview them and tap **Invite to stay**.
+
+Taplin remembers one visitor per Home Assistant address and account in
+each browser or app. It asks before replacing a visitor.
+
+[See the Taplin selection](https://senyo888.github.io/codex-pets/taplin/#pick)
+for the three residents, seven visiting friends and one special guest.
+Choose **Use with Taplin** on a supported pet to open its guide.
+
+**Using local files?** Save both files from the same installer page, or use your
+own matching v2 `pet.json` and `spritesheet.webp`. Select both under
+**Pet and movement** → **More pets** → **Local files** and check the preview before confirming. [Bubble’s files](https://senyo888.github.io/codex-pets/install/floaty/#files)
+are one example. **Bubble comes with Taplin.** You don’t need to download Bubble separately.
+
+For desktop pets, choose **Open in Codex**. You don’t need Taplin.
+Your dashboard only changes when you confirm in Taplin.
 
 ## Quality bar
 
@@ -129,7 +165,7 @@ looks face right, and strict chroma validation reports small edge residues. See
 | Scarlet | `f94405dc13396f703b600f4462342d5928ec7716461c86ad96551fec63b54840` | [Summary](pets/scarlet/qa/validation-summary.json) |
 | Áureo | `614dabf05306723f15415b2ae7ecae47ba4e9437ffd5083a437303f763e67098` | [Summary](pets/aureo/qa/validation-summary.json) |
 | Sprout | `1afe0cd9d765834ffb1ef2320f3d15bae7b4f3abe6073a1166cc623fb422d7c2` | [Summary](pets/sprout/qa/validation-summary.json) |
-| Floaty | `2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28` | [Summary](pets/floaty/qa/validation-summary.json) |
+| Bubble | `2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28` | [Summary](pets/floaty/qa/validation-summary.json) |
 | Ember | `8ce0e3d81524b6e461d321319ba51d6bcfa24696439ecc9e669906dca4d52a1e` | [Summary](pets/ember/qa/validation-summary.json) |
 | Pocket Santa | `ee6397c56d8d05bdbe9d39701789303109e33e4cfb84eda295a855fd674d3b48` | [Summary](pets/pocket-santa/qa/validation-summary.json) |
 
@@ -164,7 +200,16 @@ See the [Pets documentation](https://learn.chatgpt.com/docs/pets?surface=app) fo
 
 ## Contributing
 
-New pets are welcome. [Start a guided submission](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml) with an idea or partial package, or follow the [Add Your Pet guide](CONTRIBUTING.md#add-your-pet) and [catalogue contract](docs/CATALOG_CONTRACT.md) when a complete package is ready for a pull request.
+Use [Add Your Pet](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
+to open a GitHub issue for an idea, artwork or a finished package.
+Already submitted your pet? Reply to the original issue with any updates.
+
+For an optional [Taplin Special Guest appearance](https://senyo888.github.io/codex-pets/taplin/#special-guest),
+use the **Taplin Special Guest request** field or comment on your existing issue.
+Taplin chooses guests separately from catalogue review.
+
+See [the submission guide](CONTRIBUTING.md#add-your-pet) for what to include
+and [the catalogue contract](docs/CATALOG_CONTRACT.md) for package requirements.
 
 See [maintenance and security checks](docs/MAINTENANCE.md) for the pinned image
 dependency, input limits, and local secret scanning.
