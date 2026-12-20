@@ -91,5 +91,8 @@
     if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
   });
   dialog.onclose=()=>{ $('.detail').replaceChildren();opener?.focus({preventScroll:true}) };
-  window.addEventListener('pageshow',()=>{refresh();if(dialog.open)dialog.close()});
+  window.addEventListener('pageshow',event=>{
+    refresh();
+    if(event.persisted && dialog.open)dialog.close();
+  });
 })();
