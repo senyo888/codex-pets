@@ -161,7 +161,7 @@ looks face right, and strict chroma validation reports small edge residues. See
 | AetherCore | `0918897efee806f3ce294f222ad5976baa139b9cfecc33f22d02bbf5b49ef7fa` | [Summary](pets/aethercore/qa/validation-summary.json) |
 | AetherMite | `0f9400091da45f3afd5f2e97145053fd718254ceeaef3fb36c4a27fd08bf4e5c` | [Summary](pets/aethermite/qa/validation-summary.json) |
 | Aetherbite | `7b1c464eddea0761a1a6256be0c8a9af1b77fe5b0fc5c0503106942e50764a81` | [Summary](pets/aetherbite/qa/validation-summary.json) |
-| Calian | `4b9ac6125a4222a5e2391ba04ee3bf0a0b6c2fcd98aa07c8f2b2322dd614933b` | [Summary](pets/calian/qa/validation-summary.json) |
+| Calian | `54e34de7e5a8e8f7026c2a7c73bcd5a742dd2c74f1def8bfd48e5dccf08a2d0c` | [Summary](pets/calian/qa/validation-summary.json) |
 | Scarlet | `f94405dc13396f703b600f4462342d5928ec7716461c86ad96551fec63b54840` | [Summary](pets/scarlet/qa/validation-summary.json) |
 | Áureo | `614dabf05306723f15415b2ae7ecae47ba4e9437ffd5083a437303f763e67098` | [Summary](pets/aureo/qa/validation-summary.json) |
 | Sprout | `1afe0cd9d765834ffb1ef2320f3d15bae7b4f3abe6073a1166cc623fb422d7c2` | [Summary](pets/sprout/qa/validation-summary.json) |
