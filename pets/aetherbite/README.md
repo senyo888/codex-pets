@@ -27,7 +27,7 @@ Aetherbite now uses cinematic dimensional spritework without changing its recogn
 - overlapping armour plates, recessed joints, bevels, and ambient occlusion create readable front-to-back body depth;
 - polished silver, aged copper, dark visor glass, and restrained cyan emission separate the materials cleanly;
 - translucent faceted wings change overlap through coherent yaw and pitch parallax;
-- the eyes lead each look direction while the rigid helmet, upper torso, and wings follow physically;
+- the helmet and visor turn together above a steady torso and wings, making each diagonal easier to read;
 - directional travel retains an alternating articulated gait, while running remains focused systems work rather than literal locomotion;
 - waiting, review, failure, wave, and jump states remain distinct and explainable at pet size.
 
@@ -40,7 +40,7 @@ Aetherbite now uses cinematic dimensional spritework without changing its recogn
 | Atlas | `1536 × 2288` WebP |
 | Cell size | `192 × 208` |
 | Animation rows | 9 standard + 2 look-direction rows |
-| SHA-256 | `18ce2adf6e4b30c42b1943cd32398757014d26c729b7f3a63e4d969abed40346` |
+| SHA-256 | `7b1c464eddea0761a1a6256be0c8a9af1b77fe5b0fc5c0503106942e50764a81` |
 
 The package contains the exact validated spritesheet and its matching `pet.json`. No rescaling, recompression, or post-validation sprite editing was applied before publication.
 
@@ -56,15 +56,11 @@ Then select Aetherbite in **Settings → Pets** and use `/pet` to wake or tuck i
 
 ## Validation
 
-Aetherbite passed the v2 atlas validator with:
+The helmet tips upward through the last diagonal before returning to the straight-up pose. Each leftward stride mirrors its rightward counterpart to keep the hands, feet and wings inside the frame.
 
-- correct `8 × 11` geometry and alpha transparency;
-- no structural errors or validator warnings;
-- no transparent-pixel RGB residue;
-- no chroma fringe after the authoritative cleanup pass;
-- all four cardinal look directions confirmed by independent blind review;
-- no failed semantic direction verdicts across the complete 16-direction loop;
-- reviewed intermediate-axis and continuity warnings with no visible reversal, snap, clipping, identity drift, body hole, or broken attachment.
+- The v2 atlas has 74 distinct poses and 14 transparent unused cells. It passed structural checks with no errors, warnings or hidden RGB residue.
+- Three independent reviewers each scored **28/28** on 14 blind direction pairs. All 16 looks passed the labelled review, including the turn back to up.
+- The gaps between the wings and helmet stay open. The visor drops and the crest rises just below each side view while the legs and wings stay steady.
 
 [Read the validation summary](qa/validation-summary.json)
 
