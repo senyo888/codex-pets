@@ -2,7 +2,7 @@
   "ok": true,
   "petId": "bella",
   "displayName": "Bella",
-  "validatedAt": "2026-07-14",
+  "validatedAt": "2026-12-20",
   "spriteVersionNumber": 2,
   "format": "WEBP",
   "mode": "RGBA",
@@ -10,12 +10,20 @@
   "height": 2288,
   "columns": 8,
   "rows": 11,
-  "sha256": "548cb72d381fcc861f5017f0213c3d794ce2210d4b9781a58ee53331aa43344d",
+  "sha256": "495861e85812133790f958fe0020d103bcef25db2202bad197e430da4e70f97e",
   "atlasValidation": {
     "ok": true,
     "errors": 0,
     "warnings": 0,
-    "transparentRgbResiduePixels": 0
+    "transparentRgbResiduePixels": 0,
+    "chromaFringePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
   },
   "chromaDespill": {
     "ok": true,
@@ -23,11 +31,15 @@
   },
   "directionValidation": {
     "blindValidationOk": true,
+    "blindReviewers": 3,
+    "blindPairs": 14,
+    "blindAxisJudgmentsPassed": 28,
+    "unanimousAxisJudgments": 28,
     "cardinalGatesPassed": 4,
-    "semanticPasses": 6,
-    "semanticWarnings": 10,
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
     "semanticFailures": 0,
-    "reviewNote": "Intermediate-axis warnings were accepted after labeled normal-size and ordered-loop review confirmed the intended quadrants without reversal."
+    "reviewNote": "Bella lifts her chin to look up and bows to look down. Her forehead jewel tracks the turn even when her fringe covers her eyes."
   },
   "visualDesign": {
     "style": "premium modern dimensional crystalline guardian",
@@ -42,11 +54,19 @@
     "originalChoreographyPreservedOutsideRequestedRefinements": true,
     "directionalTravel": "graceful airborne glide with no foot-running",
     "jumping": "five-frame airborne curtsy",
-    "failedRowExtraction": "stable-slots reviewed as stable and unclipped"
+    "failedRowExtraction": "Wing tips restored to the correct frames and centred on the forehead jewel."
   },
   "continuity": {
     "ok": true,
     "reviewRequired": true,
-    "reviewNote": "Metric warnings were visually reviewed; no snap, scale pop, clipping, identity drift, or broken attachment was present."
+    "scanlineWarnings": 16,
+    "transitionWarnings": 1,
+    "reviewNote": "The gaps between the crown, wings and body stay clear. The larger step out of the upward pose comes from the cheek and crown turning together."
+  },
+  "motionRepair": {
+    "state": "failed",
+    "framesReviewed": 8,
+    "minimumClearancePixels": 5,
+    "reviewNote": "Bella’s wing tips stay attached throughout all eight frames of her failure reaction."
   }
 }

@@ -156,7 +156,7 @@ looks face right, and strict chroma validation reports small edge residues. See
 
 | Pet | SHA-256 | Validation |
 | --- | --- | --- |
-| Bella | `548cb72d381fcc861f5017f0213c3d794ce2210d4b9781a58ee53331aa43344d` | [Summary](pets/bella/qa/validation-summary.json) |
+| Bella | `495861e85812133790f958fe0020d103bcef25db2202bad197e430da4e70f97e` | [Summary](pets/bella/qa/validation-summary.json) |
 | AetherWing | `c5b03756e270516b8200b75cef811e094f768638633273eadc3ce0c6fa5002fa` | [Summary](pets/aetherwing/qa/validation-summary.json) |
 | AetherCore | `5ad38c56af287375f32e3706f119720a6c9122e8b5490a7fd7d6e07b05fc44dd` | [Summary](pets/aethercore/qa/validation-summary.json) |
 | AetherMite | `13869434db6f58f07c0d2571def9d8da624bc77416adc4964727084d23840384` | [Summary](pets/aethermite/qa/validation-summary.json) |

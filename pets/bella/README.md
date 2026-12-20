@@ -29,7 +29,7 @@ Bella preserves her recognizable porcelain face, luminous cyan eyes, forehead di
 - directional travel remains a graceful airborne glide rather than foot-running;
 - her jump row now performs a poised five-frame airborne curtsy.
 
-The remaining standard states retain Bella's established movement language, and all 16 look directions preserve her original clockwise choreography with physical eye, head, wing, and clothing perspective.
+Bella’s eyes and chin lead each turn. Her wings stay steady as her head follows the full circle.
 
 ## Package
 
@@ -40,7 +40,7 @@ The remaining standard states retain Bella's established movement language, and 
 | Atlas | `1536 × 2288` WebP |
 | Cell size | `192 × 208` |
 | Animation rows | 9 standard + 2 look-direction rows |
-| SHA-256 | `548cb72d381fcc861f5017f0213c3d794ce2210d4b9781a58ee53331aa43344d` |
+| SHA-256 | `495861e85812133790f958fe0020d103bcef25db2202bad197e430da4e70f97e` |
 
 The package contains the exact validated spritesheet and its matching `pet.json`. No rescaling, recompression, or post-validation sprite editing was applied before publication.
 
@@ -56,16 +56,11 @@ Then select Bella in **Settings → Pets** and use `/pet` to wake or tuck her aw
 
 ## Validation
 
-Bella passed the Codex v2 atlas validator with:
+Bella lifts her chin to look up and bows to look down. Her forehead jewel tracks the turn even when her fringe covers her eyes. Bella’s wing tips stay attached throughout all eight frames of her failure reaction.
 
-- correct `8 × 11` geometry and alpha transparency;
-- no structural errors or validator warnings;
-- no transparent-pixel RGB residue;
-- no chroma fringe after the authoritative cleanup pass;
-- all four cardinal look directions confirmed by independent blind review;
-- no failed semantic direction verdicts across the complete 16-direction loop;
-- original movement preserved outside the intentional glide and curtsy refinements;
-- reviewed intermediate-axis and continuity warnings with no visible reversal, snap, clipping, identity drift, or broken attachment.
+- The v2 atlas has 74 distinct poses and 14 transparent unused cells. It passed structural checks with no errors, warnings or hidden RGB residue.
+- Three independent reviewers each scored **28/28** on 14 blind direction pairs. All 16 looks passed the labelled review, including the turn back to up.
+- The gaps between the crown, wings and body stay clear. The larger step out of the upward pose comes from the cheek and crown turning together.
 
 [Read the validation summary](qa/validation-summary.json)
 
