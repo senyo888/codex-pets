@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="site/assets/brand/codex-pets-header.png" alt="Codex Pets orbital-paw brand header" width="86%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://github.com/senyo888/codex-pets/releases/download/v1.1.0/codex-pets-v1.1.0-winter-lab-static.png">
+  <img src="https://github.com/senyo888/codex-pets/releases/download/v1.1.0/codex-pets-v1.1.0-winter-lab.gif" alt="Bubble, Ember and Sprout turn to watch Pocket Santa offer a green parcel in the Codex Pets Winter Lab." width="100%">
+</picture>
 
 # Codex Pets
 
@@ -56,8 +59,9 @@ Preview free animated pets for the Codex desktop app. Choose a companion, explor
 | 011 | [**Ember**](pets/ember/README.md) | Ember waves hello with one paw and jumps for joy with both eyes squeezed shut. | Sprite v2 | Validated and ready |
 | 012 | [**Pocket Santa**](pets/pocket-santa/README.md) | Ho ho ho! Santa’s on his way. I hope you’ve been very good today! | Sprite v2 | Validated and ready |
 
-Each companion has a distinct identity and animation language. Every animated preview above is derived from its packaged atlas and uses a
-6.6-second idle loop, matching the desktop renderer checked in version 26.930.21537.
+Each companion has a distinct identity and animation language. The individual pet previews use a
+6.6-second idle loop from each pet’s packaged atlas, matching the desktop renderer
+checked in version 26.930.21537. The Winter Lab banner loops every eight seconds.
 The website displays still images when reduced motion is requested; each pet README
 also links to a static preview.
 See [maintenance and compatibility checks](docs/MAINTENANCE.md).
