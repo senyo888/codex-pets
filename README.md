@@ -159,7 +159,7 @@ looks face right, and strict chroma validation reports small edge residues. See
 | Bella | `495861e85812133790f958fe0020d103bcef25db2202bad197e430da4e70f97e` | [Summary](pets/bella/qa/validation-summary.json) |
 | AetherWing | `c5b03756e270516b8200b75cef811e094f768638633273eadc3ce0c6fa5002fa` | [Summary](pets/aetherwing/qa/validation-summary.json) |
 | AetherCore | `0918897efee806f3ce294f222ad5976baa139b9cfecc33f22d02bbf5b49ef7fa` | [Summary](pets/aethercore/qa/validation-summary.json) |
-| AetherMite | `13869434db6f58f07c0d2571def9d8da624bc77416adc4964727084d23840384` | [Summary](pets/aethermite/qa/validation-summary.json) |
+| AetherMite | `0f9400091da45f3afd5f2e97145053fd718254ceeaef3fb36c4a27fd08bf4e5c` | [Summary](pets/aethermite/qa/validation-summary.json) |
 | Aetherbite | `18ce2adf6e4b30c42b1943cd32398757014d26c729b7f3a63e4d969abed40346` | [Summary](pets/aetherbite/qa/validation-summary.json) |
 | Calian | `4b9ac6125a4222a5e2391ba04ee3bf0a0b6c2fcd98aa07c8f2b2322dd614933b` | [Summary](pets/calian/qa/validation-summary.json) |
 | Scarlet | `f94405dc13396f703b600f4462342d5928ec7716461c86ad96551fec63b54840` | [Summary](pets/scarlet/qa/validation-summary.json) |

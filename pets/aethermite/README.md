@@ -35,7 +35,7 @@ The animation set uses deliberate perspective shifts, grounded contact shadows, 
 | Atlas | `1536 × 2288` WebP |
 | Cell size | `192 × 208` |
 | Animation rows | 9 standard + 2 look-direction rows |
-| SHA-256 | `13869434db6f58f07c0d2571def9d8da624bc77416adc4964727084d23840384` |
+| SHA-256 | `0f9400091da45f3afd5f2e97145053fd718254ceeaef3fb36c4a27fd08bf4e5c` |
 
 The package contains the exact validated spritesheet and its matching `pet.json`. No rescaling, recompression, or post-validation sprite editing was applied before publication.
 
@@ -51,15 +51,11 @@ Then select AetherMite in **Settings → Pets** and use `/pet` to wake or tuck i
 
 ## Validation
 
-AetherMite passed the v2 atlas validator with:
+Two cyan marks on the visor point together through all 16 directions while the shell stays still. Each leftward stride mirrors the matching rightward pose so the shell, feet and fins stay inside the frame.
 
-- correct `8 × 11` geometry and alpha transparency;
-- no structural errors or validator warnings;
-- no transparent-pixel RGB residue;
-- all four cardinal look directions confirmed;
-- no failed semantic direction verdicts;
-- reviewed intermediate-direction and continuity warnings with no visible reversal, clipping, identity drift, or broken attachment;
-- preview regenerated directly from the submitted atlas at `384 × 416`.
+- The v2 atlas has 74 distinct poses and 14 transparent unused cells. It passed structural checks with no errors, warnings or hidden RGB residue.
+- Three independent reviewers each scored **28/28** on 14 blind direction pairs. All 16 looks passed the labelled review, including the turn back to up.
+- The gaps beside the crest and ears remain open. Only the visor changes during the turn.
 
 [Read the validation summary](qa/validation-summary.json)
 
