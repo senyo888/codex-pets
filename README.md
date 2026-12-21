@@ -114,24 +114,38 @@ Refresh **Settings → Pets** after copying the files.
 [Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/#demo)
 with sample data. It never connects to your home.
 
-Taplin’s [source code](https://github.com/senyo888/taplin) and
-[illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md)
-are public.
+[Taplin 1.0.0](https://github.com/senyo888/taplin/releases/tag/1.0.0) is available through Home Assistant’s built-in
+Marketplace. Setup requires an administrator account and **Home Assistant 2026.12.2 or later**.
 
-**Taplin’s branch preview has ended.** Marketplace installation opens with
-Taplin 1.0.0, the first stable release. Check the [installation guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md)
-for availability. If you already have the preview, keep it installed and
-[back it up](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds). Marketplace can’t reinstall it.
+**Already using Taplin?** If you have the preview, keep it installed and
+[back it up before updating](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds).
+Marketplace can’t reinstall the preview. If you [installed files manually](https://github.com/senyo888/taplin/blob/main/docs/migration.md#changing-installation-method),
+keep that copy in place and skip the Marketplace steps.
 
-**Already using Taplin?** Bubble, Sprout and Ember live on your dashboard.
-To invite a visiting friend, follow these steps.
+**First installation**
+
+1. Open **Settings → Marketplace → Add from link**. Enter `https://github.com/senyo888/taplin`
+   and choose **Add**. Connect GitHub through Home Assistant if prompted.
+2. Open **Taplin** from **Browse**. If asked for the type, choose **Dashboard**.
+3. Check that Marketplace offers a stable release, starting with **1.0.0**.
+   Skip commit IDs and pre-releases. Choose **Install**, then **Reload**.
+
+[Set up a floating pet or card](https://senyo888.github.io/codex-pets/taplin/#setup) · [Illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md) · [Source code](https://github.com/senyo888/taplin)
+
+**Invite a friend**
+
+Bubble, Sprout and Ember come with Taplin. To invite one of seven friends, start on your dashboard.
 
 1. Tap the paw or the light on the Taplin card.
 2. Open **Pet and movement** → **More pets** → **Codex Pets**.
-3. Choose a friend, preview them and tap **Invite to stay**.
+3. Preview a friend. For a first visit, choose **Invite to stay**.
+   If someone is already visiting, choose **Replace friend** or cancel to keep them.
 
-Taplin remembers one visitor per Home Assistant address and account in
-each browser or app. It asks before replacing a visitor.
+Replacing a friend starts the new visit here. Other views that hosted the
+previous visitor return to their regular pets.
+
+Each browser or app remembers one visitor per Home Assistant address and
+account. Special guests such as Pocket Santa share that slot.
 
 [See the Taplin selection](https://senyo888.github.io/codex-pets/taplin/#pick)
 for the three residents, seven visiting friends and one special guest.
@@ -204,6 +218,7 @@ codex-pets/
 - **Codex desktop app:** v2 packages with the full floating-pet animation and look-direction contract.
 - **Codex CLI:** compatible terminals can select locally installed custom pets with `/pets`.
 - **ChatGPT** supports [shared adoption links](#install-a-pet) for 11 pets. Adopting a pet there leaves your Codex desktop and Taplin choices unchanged.
+- [**Taplin**](#bring-codex-pets-to-home-assistant-with-taplin) supports 11 catalogue pets on Home Assistant 2026.12.2 or later.
 
 See the [Pets documentation](https://learn.chatgpt.com/docs/pets?surface=app) for current platform availability and controls.
 
