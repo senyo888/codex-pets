@@ -146,6 +146,13 @@ dl>div{display:flex;flex-direction:column-reverse}dd{font-size:36px;color:var(--
 footer{padding:38px 0 55px}footer>div{gap:22px;flex-wrap:wrap;margin-bottom:20px;font-size:14px}
 footer .brand{font-size:20px;margin-right:auto}
 footer p{font-size:13px;margin:.25em 0}footer p a{color:inherit}
+.taplin-projects{display:flex;align-items:center;flex-wrap:wrap;gap:14px 36px;padding-bottom:30px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.taplin-projects h2{font-size:18px;letter-spacing:-.015em;margin-right:auto}
+.taplin-projects a{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:620}
+.taplin-projects a:hover,.taplin-projects a:focus-visible,.taplin-projects [aria-hidden]{color:var(--mint)}
+.taplin-projects img{flex:none}
+@media(max-width:1000px){.taplin-projects h2{width:100%}}
+@media(max-width:700px){.taplin-projects{align-items:flex-start;flex-direction:column;gap:14px}}
 
 /* Dashboard sample and the per-pet guide */
 .taplin .sky{background:radial-gradient(ellipse at 78% 50%,#143e59,transparent 56%),linear-gradient(130deg,#091326,#101b3e)}
