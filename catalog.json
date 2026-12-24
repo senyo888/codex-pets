@@ -216,6 +216,24 @@
         "traits": ["Jolly", "Thoughtful", "Generous"],
         "previewAlt": "Pocket Santa looking from side to side with a green parcel peeking out of his burgundy sack"
       }
+    },
+    {
+      "catalogueNumber": "013",
+      "publicationState": "published",
+      "id": "kimi",
+      "displayName": "kimi",
+      "description": "kimi is a golden-brown and white Selkirk Rex kitten who stays curled in a ball and spins while Codex works.",
+      "spriteVersionNumber": 2,
+      "spritesheetPath": "pets/kimi/spritesheet.webp",
+      "previewPath": "pets/kimi/preview.gif",
+      "installPage": "https://senyo888.github.io/codex-pets/install/kimi/",
+      "sha256": "66a185c3e725ef0010686c4fac0028d9c86293852208704b5df077f679e875c7",
+      "presentation": {
+        "shortRole": "Curly-coated desk companion",
+        "summary": "This Selkirk Rex kitten trots with a curl at the tip of the tail, then tucks in all four paws for a spin.",
+        "traits": ["Round curious eyes", "Cream ruff", "Plume-like tail"],
+        "previewAlt": "kimi blinking with a fluffy tail curled around the front paws"
+      }
     }
   ]
 }

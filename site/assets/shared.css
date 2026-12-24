@@ -111,7 +111,7 @@ summary::-webkit-details-marker{display:none}
 [data-pet-id=aethercore]{--tint:64 152 255}[data-pet-id=aethermite]{--tint:237 157 80}
 [data-pet-id=aetherbite]{--tint:106 224 240}[data-pet-id=calian]{--tint:106 212 179}
 [data-pet-id=scarlet],[data-pet-id=ember]{--tint:251 117 91}
-[data-pet-id=aureo],[data-pet-id=pocket-santa]{--tint:244 168 68}[data-pet-id=sprout]{--tint:49 241 185}
+[data-pet-id=aureo],[data-pet-id=kimi],[data-pet-id=pocket-santa]{--tint:244 168 68}[data-pet-id=sprout]{--tint:49 241 185}
 #empty{text-align:center;padding:56px 0}#empty p{margin-bottom:18px}
 .portrait{padding:0;width:min(445px,94%);max-height:92%;max-height:92svh;overflow:auto;color:inherit;box-shadow:0 16px 120px #000a}
 .portrait::backdrop{background:#02091bd9;backdrop-filter:blur(8px)}
