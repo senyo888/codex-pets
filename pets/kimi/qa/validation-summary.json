@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "petId": "kimi",
+  "displayName": "kimi",
+  "validatedAt": "2026-12-24",
+  "spriteVersionNumber": 2,
+  "sha256": "66a185c3e725ef0010686c4fac0028d9c86293852208704b5df077f679e875c7",
+  "format": "WEBP",
+  "mode": "RGBA",
+  "width": 1536,
+  "height": 2288,
+  "rows": 11,
+  "columns": 8,
+  "atlasValidation": {
+    "ok": true,
+    "errors": 0,
+    "warnings": 0,
+    "transparentRgbResiduePixels": 0,
+    "distinctPoses": 74,
+    "unusedTransparentCells": 14,
+    "neutralCell": {
+      "row": 0,
+      "column": 6,
+      "zeroBased": true
+    }
+  },
+  "movementValidation": {
+    "ok": true,
+    "rightFrames": 8,
+    "leftFrames": 8,
+    "curledSpinFrames": 6,
+    "reviewNote": "The kitten keeps its golden tabby coat and cream ruff through the raised-tail run. Its paws stay tucked for the entire turn."
+  },
+  "directionValidation": {
+    "semanticPasses": 16,
+    "semanticWarnings": 0,
+    "semanticFailures": 0,
+    "cardinalGatesPassed": 4,
+    "reviewNote": "The 16 gaze cells are pixel-identical to the previously reviewed originals. Both eyes follow the clockwise sequence."
+  },
+  "continuity": {
+    "ok": true,
+    "reviewRequired": true,
+    "warnings": [
+      "000 has transparent interior hole rows (y=10, y=11, y=12, y=13, +2 more)",
+      "022.5 has transparent interior hole rows (y=11, y=12, y=13, y=14, +2 more)",
+      "157.5->180 diff is a local outlier (3702 pixels vs neighbor average 1806)"
+    ],
+    "reviewNote": "The two gaps are between the ear outlines. The downward turn from 157.5 to 180 degrees reveals the crown, and the planted paws remain aligned."
+  }
+}

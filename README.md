@@ -11,7 +11,7 @@
 
 Preview free animated pets for the Codex desktop app. Choose a companion, explore their personality or create a pet of your own.
 
-![Pets](https://img.shields.io/badge/pets-12-67e8f9?style=flat-square)
+![Pets](https://img.shields.io/badge/pets-13-67e8f9?style=flat-square)
 ![Sprite format](https://img.shields.io/badge/sprite%20format-v2-a78bfa?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC%20BY%204.0-fbbf24?style=flat-square)
 [![Give Codex Pets a star on GitHub](https://img.shields.io/github/stars/senyo888/codex-pets?style=flat-square&logo=github&label=Give%20us%20a%20star&color=fbbf24)](https://github.com/senyo888/codex-pets)
@@ -28,10 +28,11 @@ Preview free animated pets for the Codex desktop app. Choose a companion, explor
 <a href="pets/floaty/README.md"><img src="pets/floaty/preview.gif?v=a550b4270ff9" alt="Bubble bobbing in the air and blinking with a smile" width="150"></a>
 <a href="pets/ember/README.md"><img src="pets/ember/preview.gif?v=1d9468cc3577" alt="Ember, a smiling orange fox with a teal scarf and a white-tipped tail" width="150"></a>
 <a href="pets/pocket-santa/README.md"><img src="pets/pocket-santa/preview.gif?v=1cb8159ac23c" alt="Pocket Santa looking from side to side with a green parcel peeking out of his burgundy sack" width="150"></a>
+<a href="pets/kimi/README.md"><img src="pets/kimi/preview.gif?v=f1a7b5061172" alt="kimi blinking with a fluffy tail curled around the front paws" width="150"></a>
 
-## [Bella](pets/bella/README.md) · [AetherWing](pets/aetherwing/README.md) · [AetherCore](pets/aethercore/README.md) · [AetherMite](pets/aethermite/README.md) · [Aetherbite](pets/aetherbite/README.md) · [Calian](pets/calian/README.md) · [Scarlet](pets/scarlet/README.md) · [Áureo](pets/aureo/README.md) · [Sprout](pets/sprout/README.md) · [Bubble](pets/floaty/README.md) · [Ember](pets/ember/README.md) · [Pocket Santa](pets/pocket-santa/README.md)
+## [Bella](pets/bella/README.md) · [AetherWing](pets/aetherwing/README.md) · [AetherCore](pets/aethercore/README.md) · [AetherMite](pets/aethermite/README.md) · [Aetherbite](pets/aetherbite/README.md) · [Calian](pets/calian/README.md) · [Scarlet](pets/scarlet/README.md) · [Áureo](pets/aureo/README.md) · [Sprout](pets/sprout/README.md) · [Bubble](pets/floaty/README.md) · [Ember](pets/ember/README.md) · [Pocket Santa](pets/pocket-santa/README.md) · [kimi](pets/kimi/README.md)
 
-*12 distinct companions, each shipped as a transparent and inspectable v2 package.*
+*13 distinct companions, each shipped as a transparent and inspectable v2 package.*
 
 [**Browse the catalogue**](https://senyo888.github.io/codex-pets/) · [**Adopt in ChatGPT**](#install-a-pet) · [**Home Assistant with Taplin**](#bring-codex-pets-to-home-assistant-with-taplin) · [**Add Your Pet**](https://github.com/senyo888/codex-pets/issues/new?template=add-your-pet.yml)
 
@@ -58,6 +59,7 @@ Preview free animated pets for the Codex desktop app. Choose a companion, explor
 | 010 | [**Bubble**](pets/floaty/README.md) | Bubble glides beside you, following each turn with a flick of the crest and a sweep of the tail. | Sprite v2 | Validated and ready |
 | 011 | [**Ember**](pets/ember/README.md) | Ember waves hello with one paw and jumps for joy with both eyes squeezed shut. | Sprite v2 | Validated and ready |
 | 012 | [**Pocket Santa**](pets/pocket-santa/README.md) | Ho ho ho! Santa’s on his way. I hope you’ve been very good today! | Sprite v2 | Validated and ready |
+| 013 | [**kimi**](pets/kimi/README.md) | This Selkirk Rex kitten trots with a curl at the tip of the tail, then tucks in all four paws for a spin. | Sprite v2 | Validated and ready |
 
 Each companion has a distinct identity and animation language. The individual pet previews use a
 6.6-second idle loop from each pet’s packaged atlas, matching the desktop renderer
@@ -72,7 +74,7 @@ Calian and Scarlet form a sister act of unmatched diligence: Calian isolates dec
 
 ## Install a pet
 
-**In ChatGPT**, choose **Adopt in ChatGPT** next to your pet. Sign in if asked, check the name on the shared pet page and confirm adoption. No files are needed. Áureo is available for Codex desktop only.
+**In ChatGPT**, choose **Adopt in ChatGPT** next to your pet. Sign in if asked, check the name on the shared pet page and confirm adoption. No files are needed. Áureo and kimi are available for Codex desktop only.
 
 **On Codex desktop**, choose **Open installer**, then **Open in Codex**. Allow your browser to open the app if it asks. If the app doesn’t open, try **Installer did not open?** or save both files under **Manual download**. Each pet’s README includes creator notes and artwork credits.
 
@@ -90,6 +92,7 @@ Calian and Scarlet form a sister act of unmatched diligence: Calian isolates dec
 | Bubble | `floaty` | [Open installer](https://senyo888.github.io/codex-pets/install/floaty/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b1dc97960748191b95f21a1bb879ac5) | [Read README](pets/floaty/README.md) |
 | Ember | `ember` | [Open installer](https://senyo888.github.io/codex-pets/install/ember/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27b510bc88819196870d45ea1e86f0) | [Read README](pets/ember/README.md) |
 | Pocket Santa | `pocket-santa` | [Open installer](https://senyo888.github.io/codex-pets/install/pocket-santa/) | [Adopt in ChatGPT](https://chatgpt.com/s/sharepet_6b27b515af448191906908df297f49a3) | [Read README](pets/pocket-santa/README.md) |
+| kimi | `kimi` | [Open installer](https://senyo888.github.io/codex-pets/install/kimi/) | — | [Read README](pets/kimi/README.md) |
 
 After installing in Codex, open **Settings → Pets**, choose your companion, and wake it with `/pet`.
 
@@ -171,7 +174,7 @@ Every published pet includes:
 - direction and continuity review;
 - public QA sheets and a sanitized validation summary.
 
-All 12 published pets ship as exact `1536 × 2288` RGBA WebP atlases. Each published spritesheet's SHA-256 matches `catalog.json` and its linked validation summary.
+All 13 published pets ship as exact `1536 × 2288` RGBA WebP atlases. Each published spritesheet's SHA-256 matches `catalog.json` and its linked validation summary.
 
 Áureo retains the submitted artwork and is reviewed with limitations: some leftward
 looks face right, and strict chroma validation reports small edge residues. See
@@ -191,6 +194,7 @@ looks face right, and strict chroma validation reports small edge residues. See
 | Bubble | `2f58c7e74aec31ff3e9f7611702f8189357c04786bcf558d52c2b1c2f552fe28` | [Summary](pets/floaty/qa/validation-summary.json) |
 | Ember | `8ce0e3d81524b6e461d321319ba51d6bcfa24696439ecc9e669906dca4d52a1e` | [Summary](pets/ember/qa/validation-summary.json) |
 | Pocket Santa | `ee6397c56d8d05bdbe9d39701789303109e33e4cfb84eda295a855fd674d3b48` | [Summary](pets/pocket-santa/qa/validation-summary.json) |
+| kimi | `66a185c3e725ef0010686c4fac0028d9c86293852208704b5df077f679e875c7` | [Summary](pets/kimi/qa/validation-summary.json) |
 
 ## Repository layout
 
@@ -247,5 +251,6 @@ The pet artwork, animations, previews, and repository documentation are availabl
 
 Collection maintained by **Senyo** · Source: `senyo888/codex-pets`
 
-Áureo artwork and animation: [@0MartinSmith0](https://github.com/0MartinSmith0).
+[@0MartinSmith0](https://github.com/0MartinSmith0) created Áureo’s artwork and animation.
+[LiyuanMAI](https://github.com/LiyuanMAI/Kimi/releases/tag/v1.0.4) created kimi’s artwork and documentation.
 See each pet’s README for its attribution and source.

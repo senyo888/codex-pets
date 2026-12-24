@@ -667,7 +667,8 @@ h1 {
 }
 
 .aethercore-theme .installer-card,
-.aureo-theme .installer-card {
+.aureo-theme .installer-card,
+.kimi-theme .installer-card {
   --accent: #f9c642;
   --accent-rgb: 249, 198, 66;
 }
