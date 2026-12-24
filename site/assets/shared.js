@@ -90,7 +90,12 @@
     const r=dialog.getBoundingClientRect();
     if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();
   });
-  dialog.onclose=()=>{ $('.detail').replaceChildren();opener?.focus({preventScroll:true}) };
+  dialog.onclose=()=>{
+    // A queued close event can arrive after another pet has opened.
+    if (dialog.open) return;
+    $('.detail').replaceChildren();
+    opener?.focus({preventScroll:true});
+  };
   window.addEventListener('pageshow',event=>{
     refresh();
     if(event.persisted && dialog.open)dialog.close();
