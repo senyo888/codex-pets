@@ -1,11 +1,12 @@
 name: Add Your Pet
 description: Suggest a pet, share work in progress or send a finished package for review.
 title: "[Pet submission] "
+labels: ["pet submission"]
 body:
   - type: markdown
     attributes:
       value: |
-        **One issue per pet.** Include your pet’s name in the title. If you can reply to an existing issue for your pet, add your request there.
+        **One issue per pet.** Include your pet’s name in the title. Submissions stay open even after publication. Reply to your pet’s original issue for updates or new requests.
 
         Ideas are welcome. You can also ask for a Taplin Special Guest appearance below.
 

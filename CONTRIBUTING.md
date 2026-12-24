@@ -92,8 +92,20 @@ submit a pet and respond to feedback entirely through the issue.
    [installation and scan instructions](docs/MAINTENANCE.md#secret-scanning).
    It checks available history and public working files, including new untracked files.
 
-5. Push your branch and open a pull request. The repository pull request template
-   contains the final package and review checklist.
+5. Push your branch and open a pull request. Complete the package and review
+   checklist in the pull request template. Refer to the submission with
+   `Refs #123` in pull requests and commits, replacing 123 with the issue number.
+   Avoid closing keywords and links through GitHub’s Development sidebar.
+
+### Keep pet submissions open
+
+Every pet submission stays open for future updates, including after rejection or
+publication. Record decisions in replies and labels. After verifying the live
+catalogue and installer, reply with the links and add `published`.
+
+Keep **Auto-close issues with merged linked pull requests** off in the repository’s
+**Settings → General → Issues**. Exclude pet submissions from any stale-issue or
+other automatic closure rules, including older submissions without a label.
 
 ## Required package
 

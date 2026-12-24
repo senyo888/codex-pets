@@ -1,6 +1,8 @@
 ## Summary
 
-<!-- Explain what changed and why. Link a guided submission issue with "Closes #..." when one exists. -->
+<!-- Explain what changed and why. Pet submission issues always stay open for updates.
+Use a plain reference such as "Refs #123" in PRs and commits. Never use closing
+keywords or link a submission through GitHub's Development sidebar. -->
 
 ## Change type
 
@@ -17,7 +19,7 @@
 - Pet ID:
 - Catalogue number:
 - Update subtype: New / Atlas / Preview only / Metadata / Version / Identity / N/A
-- Related issue:
+- Related issue: <!-- Refs #123 or N/A -->
 - Attribution:
 
 ## Package checklist
