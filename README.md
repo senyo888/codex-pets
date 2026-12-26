@@ -117,21 +117,25 @@ Refresh **Settings → Pets** after copying the files.
 [Try the interactive demo](https://senyo888.github.io/codex-pets/taplin/#demo)
 with sample data. It never connects to your home.
 
-[Taplin 1.0.0](https://github.com/senyo888/taplin/releases/tag/1.0.0) is available through Home Assistant’s built-in
-Marketplace. Setup requires an administrator account and **Home Assistant 2026.12.2 or later**.
+Install the [latest stable Taplin release](https://github.com/senyo888/taplin/releases/latest) through Home Assistant’s built-in
+Marketplace. You’ll need an administrator account and **Home Assistant 2026.12.2 or later**.
+[Read the installation guide](https://github.com/senyo888/taplin/blob/main/docs/installation.md).
 
-**Already using Taplin?** If you have the preview, keep it installed and
-[back it up before updating](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds).
-Marketplace can’t reinstall the preview. If you [installed files manually](https://github.com/senyo888/taplin/blob/main/docs/migration.md#changing-installation-method),
-keep that copy in place and skip the Marketplace steps.
+- **Marketplace update** — [Back up Home Assistant and your Taplin settings](https://github.com/senyo888/taplin/blob/main/docs/migration.md),
+  then choose **Marketplace → Installed → Taplin → Update**. Reload each browser and app.
+  Keep just one Taplin module managed by Marketplace.
+- **Preview** — Keep it installed and [back it up before updating](https://github.com/senyo888/taplin/blob/main/docs/migration.md#backup-and-recovery-for-both-builds).
+  Marketplace can’t reinstall the preview.
+- **Manual installation** — [Keep your existing files](https://github.com/senyo888/taplin/blob/main/docs/migration.md#changing-installation-method).
+  Skip the Marketplace steps to avoid loading Taplin twice.
 
 **First installation**
 
 1. Open **Settings → Marketplace → Add from link**. Enter `https://github.com/senyo888/taplin`
    and choose **Add**. Connect GitHub through Home Assistant if prompted.
 2. Open **Taplin** from **Browse**. If asked for the type, choose **Dashboard**.
-3. Check that Marketplace offers a stable release, starting with **1.0.0**.
-   Skip commit IDs and pre-releases. Choose **Install**, then **Reload**.
+3. Check that Marketplace offers the latest stable release. Skip commit IDs and pre-releases.
+   Choose **Install**, review the warning and confirm. Then choose **Reload**.
 
 [Set up a floating pet or card](https://senyo888.github.io/codex-pets/taplin/#setup) · [Illustrated tour](https://github.com/senyo888/taplin/blob/main/docs/tour.md) · [Source code](https://github.com/senyo888/taplin)
 
